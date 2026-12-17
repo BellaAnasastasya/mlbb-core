@@ -94,6 +94,8 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
+        "https://mlbbhub.com/images/items/berserkers-fury.webp",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/berserkers_fury.png",
         "https://mlbbhub.com/images/items/berserkers-fury.png"
       ],
       "status": "partial_catalog",
@@ -130,6 +132,8 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
+        "https://mlbbhub.com/images/items/blade-of-despair.webp",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/blade_of_despair.png",
         "https://mlbbhub.com/images/items/blade-of-despair.png"
       ],
       "status": "partial_catalog",
@@ -142,6 +146,8 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
+        "https://mlbbhub.com/images/items/blade-of-the-heptaseas.webp",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/blade_of_the_heptaseas.png",
         "https://mlbbhub.com/images/items/blade-of-the-heptaseas.png"
       ],
       "status": "partial_catalog",
@@ -475,6 +481,8 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
+        "https://mlbbhub.com/images/items/endless-battle.webp",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/endless_battle.png",
         "https://mlbbhub.com/images/items/endless-battle.png"
       ],
       "status": "partial_catalog",
@@ -659,6 +667,8 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
+        "https://mlbbhub.com/images/items/great-dragon-spear.webp",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/great_dragon_spear.png",
         "https://mlbbhub.com/images/items/great-dragon-spear.png"
       ],
       "status": "partial_catalog",
@@ -683,7 +693,10 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
-        "https://mlbbhub.com/images/items/haass-claws.png"
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/haas_claws.png",
+        "https://mlbbhub.com/images/items/haas-claws.png",
+        "https://mlbbhub.com/images/items/haass-claws.png",
+        "https://mlbbhub.com/images/items/haass-claws.webp"
       ],
       "status": "partial_catalog",
       "source": "https://mlbbhub.com/items"
@@ -740,6 +753,8 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
+        "https://mlbbhub.com/images/items/hunter-strike.webp",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/hunter_strike.png",
         "https://mlbbhub.com/images/items/hunter-strike.png"
       ],
       "status": "partial_catalog",
@@ -783,7 +798,9 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
-        "https://mlbbhub.com/images/items/immortality.png"
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/immortality.png",
+        "https://mlbbhub.com/images/items/immortality.png",
+        "https://mlbbhub.com/images/items/immortality.webp"
       ],
       "status": "partial_catalog",
       "source": "https://mlbbhub.com/items"
@@ -903,9 +920,11 @@
       "effect": "CD Reduction",
       "recipe": null,
       "imageUrls": [
-        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/magic_boots.png",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/magic_shoes.png",
         "https://mlbbhub.com/images/items/magic-boots.png",
-        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Magic%20Boots%20ML.png"
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Magic%20Boots%20ML.png",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/magic_boots.png",
+        "https://mlbbhub.com/images/items/magic-boots.webp"
       ],
       "status": "partial_stats",
       "source": "https://mlbbhub.com/items/magic-boots"
@@ -965,6 +984,8 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
+        "https://mlbbhub.com/images/items/malefic-gun.webp",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/malefic_gun.png",
         "https://mlbbhub.com/images/items/malefic-gun.png"
       ],
       "status": "partial_catalog",
@@ -977,6 +998,8 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
+        "https://mlbbhub.com/images/items/malefic-roar.webp",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/malefic_roar.png",
         "https://mlbbhub.com/images/items/malefic-roar.png"
       ],
       "status": "partial_catalog",
@@ -1099,7 +1122,9 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
-        "https://mlbbhub.com/images/items/rapid-boots.png"
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/rapid_boots.png",
+        "https://mlbbhub.com/images/items/rapid-boots.png",
+        "https://mlbbhub.com/images/items/rapid-boots.webp"
       ],
       "status": "partial_catalog",
       "source": "https://mlbbhub.com/items"
@@ -1147,7 +1172,9 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
-        "https://mlbbhub.com/images/items/rose-gold-meteor.png"
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/rose_gold_meteor.png",
+        "https://mlbbhub.com/images/items/rose-gold-meteor.png",
+        "https://mlbbhub.com/images/items/rose-gold-meteor.webp"
       ],
       "status": "partial_catalog",
       "source": "https://mlbbhub.com/items"
@@ -1165,6 +1192,8 @@
       },
       "recipe": null,
       "imageUrls": [
+        "https://mlbbhub.com/images/items/sea-halberd.webp",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/sea_halberd.png",
         "https://mlbbhub.com/images/items/sea-halberd.png"
       ],
       "status": "partial_catalog",
@@ -1232,6 +1261,8 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
+        "https://mlbbhub.com/images/items/swift-boots.webp",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/swift_boots.png",
         "https://mlbbhub.com/images/items/swift-boots.png"
       ],
       "status": "partial_catalog",
@@ -1300,7 +1331,8 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/tough_boots.png",
         "https://mlbbhub.com/images/items/tough-boots.png",
-        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Tough%20Boots%20ML.png"
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Tough%20Boots%20ML.png",
+        "https://mlbbhub.com/images/items/tough-boots.webp"
       ],
       "status": "partial_stats",
       "source": "https://mlbbhub.com/items/tough-boots"
@@ -1350,7 +1382,9 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
-        "https://mlbbhub.com/images/items/warrior-boots.png"
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/warrior_boots.png",
+        "https://mlbbhub.com/images/items/warrior-boots.png",
+        "https://mlbbhub.com/images/items/warrior-boots.webp"
       ],
       "status": "partial_catalog",
       "source": "https://mlbbhub.com/items"
@@ -1362,7 +1396,9 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
-        "https://mlbbhub.com/images/items/wind-of-nature.png"
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/wind_of_nature.png",
+        "https://mlbbhub.com/images/items/wind-of-nature.png",
+        "https://mlbbhub.com/images/items/wind-of-nature.webp"
       ],
       "status": "partial_catalog",
       "source": "https://mlbbhub.com/items"
@@ -1374,7 +1410,9 @@
       "effect": null,
       "recipe": null,
       "imageUrls": [
-        "https://mlbbhub.com/images/items/windtalker.png"
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/windtalker.png",
+        "https://mlbbhub.com/images/items/windtalker.png",
+        "https://mlbbhub.com/images/items/windtalker.webp"
       ],
       "status": "partial_catalog",
       "source": "https://mlbbhub.com/items"

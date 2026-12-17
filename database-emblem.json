@@ -59,7 +59,13 @@
         "attackSpeedPct": 15,
         "adaptiveAttack": 16,
         "adaptivePenetrationPct": 10
-      }
+      },
+      "imageUrls": [
+        "https://mlbbhub.com/images/emblems/marksman.webp",
+        "https://mlbbhub.com/images/emblems/marksman.png",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-emblem/marksman.png",
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-emblem/marksman_emblem.png"
+      ]
     }
   },
   "talents": {
