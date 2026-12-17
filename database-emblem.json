@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "patch": "2.2.38",
+  "season": 43,
+  "updatedAt": "2026-12-17",
+  "source": "https://mlbbhub.com/emblems",
+  "emblems": {
+    "basic-common": {
+      "name": "Basic Common",
+      "maxLevelStats": {
+        "hybridRegen": 12,
+        "hp": 275,
+        "adaptiveAttack": 22
+      }
+    },
+    "tank": {
+      "name": "Tank",
+      "maxLevelStats": {
+        "hp": 500,
+        "hybridDefense": 10,
+        "hpRegen": 4
+      }
+    },
+    "assassin": {
+      "name": "Assassin",
+      "maxLevelStats": {
+        "adaptivePenetration": 14,
+        "adaptiveAttack": 10,
+        "movementSpeedPct": 3
+      }
+    },
+    "mage": {
+      "name": "Mage",
+      "maxLevelStats": {
+        "magicPower": 30,
+        "cooldownReductionPct": 5,
+        "magicPenetration": 8
+      }
+    },
+    "fighter": {
+      "name": "Fighter",
+      "maxLevelStats": {
+        "hybridLifestealPct": 10,
+        "adaptiveAttack": 16,
+        "hybridDefense": 8
+      }
+    },
+    "support": {
+      "name": "Support",
+      "maxLevelStats": {
+        "healingEffectPct": 12,
+        "cooldownReductionPct": 10,
+        "movementSpeedPct": 6
+      }
+    },
+    "marksman": {
+      "name": "Marksman",
+      "maxLevelStats": {
+        "attackSpeedPct": 15,
+        "adaptiveAttack": 16,
+        "adaptivePenetrationPct": 10
+      }
+    }
+  },
+  "talents": {
+    "thrill": {
+      "name": "Thrill",
+      "tier": 1,
+      "parameters": {
+        "adaptiveAttack": 16
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "swift": {
+      "name": "Swift",
+      "tier": 1,
+      "parameters": {
+        "attackSpeedPct": 10
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "vitality": {
+      "name": "Vitality",
+      "tier": 1,
+      "parameters": {
+        "hp": 225
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "rupture": {
+      "name": "Rupture",
+      "tier": 1,
+      "parameters": {
+        "adaptivePenetration": 5
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "inspire": {
+      "name": "Inspire",
+      "tier": 1,
+      "parameters": {
+        "cooldownReductionPct": 5,
+        "manaRegen": 2
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "firmness": {
+      "name": "Firmness",
+      "tier": 1,
+      "parameters": {
+        "physicalDefense": 8,
+        "magicDefense": 8
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "agility": {
+      "name": "Agility",
+      "tier": 1,
+      "parameters": {
+        "movementSpeedPct": 4
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "fatal": {
+      "name": "Fatal",
+      "tier": 1,
+      "parameters": {
+        "critChancePct": 5,
+        "critDamagePct": 5
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "wilderness-blessing": {
+      "name": "Wilderness Blessing",
+      "tier": 2,
+      "parameters": {
+        "jungleRiverMovePct": 10
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "seasoned-hunter": {
+      "name": "Seasoned Hunter",
+      "tier": 2,
+      "parameters": {
+        "lordTurtleDamagePct": 15
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "tenacity": {
+      "name": "Tenacity",
+      "tier": 2,
+      "parameters": {
+        "lowHpThresholdPct": 50,
+        "damageReductionPct": 5
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "master-assassin": {
+      "name": "Master Assassin",
+      "tier": 2,
+      "parameters": {
+        "isolatedDamagePct": 7
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "bargain-hunter": {
+      "name": "Bargain Hunter",
+      "tier": 2,
+      "parameters": {
+        "priceMultiplierPct": 95
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "festival-of-blood": {
+      "name": "Festival of Blood",
+      "tier": 2,
+      "parameters": {
+        "spellVampPct": 6,
+        "perStackPct": 0.5,
+        "maxStacks": 12
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "pull-yourself-together": {
+      "name": "Pull Yourself Together",
+      "tier": 2,
+      "parameters": {
+        "initialReductionPct": 12,
+        "perStackPct": 1,
+        "maxStacks": 8
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "weapon-master": {
+      "name": "Weapon Master",
+      "tier": 2,
+      "parameters": {
+        "attackBonusPct": 8
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "impure-rage": {
+      "name": "Impure Rage",
+      "tier": 3,
+      "parameters": {
+        "targetMaxHpPct": 4,
+        "manaRestorePct": 2,
+        "cooldownSec": 5
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "quantum-charge": {
+      "name": "Quantum Charge",
+      "tier": 3,
+      "parameters": {
+        "movementSpeedPct": 30,
+        "cooldownSec": 10
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "war-cry": {
+      "name": "War Cry",
+      "tier": 3,
+      "parameters": {
+        "damageBonusPct": 8,
+        "durationSec": 6,
+        "cooldownSec": 6
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "temporal-reign": {
+      "name": "Temporal Reign",
+      "tier": 3,
+      "parameters": {
+        "durationSec": 4,
+        "cooldownSec": 20
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "concussive-blast": {
+      "name": "Concussive Blast",
+      "tier": 3,
+      "parameters": {
+        "baseDamage": 100,
+        "maxHpScalingPct": 8,
+        "cooldownSec": 15
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "killing-spree": {
+      "name": "Killing Spree",
+      "tier": 3,
+      "parameters": {
+        "targetHpThresholdPct": 30,
+        "lostHpRestorePct": 15,
+        "movementSpeedPct": 20,
+        "cooldownSec": 30
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "lethal-ignition": {
+      "name": "Lethal Ignition",
+      "tier": 3,
+      "parameters": {
+        "cooldownSec": 15
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "brave-smite": {
+      "name": "Brave Smite",
+      "tier": 3,
+      "parameters": {
+        "maxHpRestorePct": 5,
+        "cooldownSec": 6
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "focusing-mark": {
+      "name": "Focusing Mark",
+      "tier": 3,
+      "parameters": {
+        "allyDamagePct": 6,
+        "movementSpeedPct": 10,
+        "durationSec": 3,
+        "cooldownSec": 4
+      },
+      "status": "partial_effect",
+      "effect": null
+    },
+    "weakness-finder": {
+      "name": "Weakness Finder",
+      "tier": 3,
+      "parameters": {
+        "slowPct": 50,
+        "attackSpeedReductionPct": 30,
+        "durationSec": 1,
+        "cooldownSec": 10
+      },
+      "status": "partial_effect",
+      "effect": null
+    }
+  },
+  "coverage": "Nama dan atribut; parameter efek parsial, bukan simulator lengkap"
+}

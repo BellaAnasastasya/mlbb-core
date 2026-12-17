@@ -1,0 +1,1368 @@
+{
+  "schemaVersion": 1,
+  "patch": "2.2.38",
+  "season": 43,
+  "updatedAt": "2026-12-17",
+  "source": "https://mlbbhub.com/items",
+  "coverage": "104 katalog; statistik parsial, null = belum diisi; harga dari listing 16 Desember; CDR lama 16 item dari Lab",
+  "items": {
+    "allow-throw": {
+      "name": "Allow Throw",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/allow-throw.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "antique-cuirass": {
+      "name": "Antique Cuirass",
+      "gold": 2170,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/antique-cuirass.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "arcane-boots": {
+      "name": "Arcane Boots",
+      "gold": 720,
+      "stats": {
+        "cooldownReductionPct": 0
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/arcane_boots.png",
+        "https://mlbbhub.com/images/items/arcane-boots.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Arcane%20Boots%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "ares-belt": {
+      "name": "Ares Belt",
+      "gold": 700,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/ares-belt.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "athenas-shield": {
+      "name": "Athena's Shield",
+      "gold": 2150,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/athenas-shield.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "azure-blade": {
+      "name": "Azure Blade",
+      "gold": 600,
+      "stats": {
+        "cooldownReductionPct": 5
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/azure-blade.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "berserkers-fury": {
+      "name": "Berserker's Fury",
+      "gold": 2390,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/berserkers-fury.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "black-ice-shield": {
+      "name": "Black Ice Shield",
+      "gold": 780,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/black-ice-shield.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "blade-armor": {
+      "name": "Blade Armor",
+      "gold": 1910,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/blade-armor.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "blade-of-despair": {
+      "name": "Blade of Despair",
+      "gold": 3010,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/blade-of-despair.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "blade-of-the-heptaseas": {
+      "name": "Blade of the Heptaseas",
+      "gold": 1950,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/blade-of-the-heptaseas.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "blood-wings": {
+      "name": "Blood Wings",
+      "gold": 2100,
+      "stats": {
+        "cooldownReductionPct": 0
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/blood_wings.png",
+        "https://mlbbhub.com/images/items/blood-wings.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Blood%20Wings%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "bloody-retribution": {
+      "name": "Bloody Retribution",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/bloody-retribution.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "book-of-sages": {
+      "name": "Book of Sages",
+      "gold": 450,
+      "stats": {
+        "cooldownReductionPct": 5
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/book-of-sages.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "boots": {
+      "name": "Boots",
+      "gold": 250,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/boots.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "broken-heart": {
+      "name": "Broken Heart",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/broken-heart.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "brute-force-breastplate": {
+      "name": "Brute Force Breastplate",
+      "gold": 2070,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/brute-force-breastplate.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "chastise-pauldron": {
+      "name": "Chastise Pauldron",
+      "gold": 2100,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/chastise-pauldron.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "clock-of-destiny": {
+      "name": "Clock of Destiny",
+      "gold": 2030,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/clock_of_destiny.png",
+        "https://mlbbhub.com/images/items/clock-of-destiny.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Clock%20of%20Destiny%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "conceal": {
+      "name": "Conceal",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/conceal.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "concentrated-energy": {
+      "name": "Concentrated Energy",
+      "gold": 2020,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/concentrated-energy.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "corrosion-scythe": {
+      "name": "Corrosion Scythe",
+      "gold": 2050,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/corrosion-scythe.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "cursed-helmet": {
+      "name": "Cursed Helmet",
+      "gold": 1910,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/cursed-helmet.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "dagger": {
+      "name": "Dagger",
+      "gold": 250,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/dagger.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "demon-boots": {
+      "name": "Demon Boots",
+      "gold": 720,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/demon-boots.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "demon-hunter-sword": {
+      "name": "Demon Hunter Sword",
+      "gold": 2180,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/demon-hunter-sword.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "dire-hit": {
+      "name": "Dire Hit",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/dire-hit.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "divine-glaive": {
+      "name": "Divine Glaive",
+      "gold": 1970,
+      "stats": {
+        "cooldownReductionPct": 0
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/divine_glaive.png",
+        "https://mlbbhub.com/images/items/divine-glaive.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Divine%20Glaive%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "dominance-ice": {
+      "name": "Dominance Ice",
+      "gold": 2010,
+      "stats": null,
+      "effect": {
+        "antiheal": {
+          "remainingHealShieldPct": 60,
+          "durationSec": 1,
+          "stackGroup": "Lifebane"
+        }
+      },
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/dominance-ice.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "dreadnaught-armor": {
+      "name": "Dreadnaught Armor",
+      "gold": 730,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/dreadnaught-armor.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "elegant-gem": {
+      "name": "Elegant Gem",
+      "gold": 700,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/elegant-gem.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "enchanted-talisman": {
+      "name": "Enchanted Talisman",
+      "gold": 2070,
+      "stats": {
+        "cooldownReductionPct": 15
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/enchanted_talisman.png",
+        "https://mlbbhub.com/images/items/enchanted-talisman.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Enchanted%20Talisman%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "encourage": {
+      "name": "Encourage",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/encourage.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "endless-battle": {
+      "name": "Endless Battle",
+      "gold": 2330,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/endless-battle.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "exotic-veil": {
+      "name": "Exotic Veil",
+      "gold": 600,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/exotic-veil.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "expert-gloves": {
+      "name": "Expert Gloves",
+      "gold": 500,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/expert-gloves.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "favor": {
+      "name": "Favor",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/favor.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "feather-of-heaven": {
+      "name": "Feather of Heaven",
+      "gold": 2030,
+      "stats": {
+        "cooldownReductionPct": 5
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/feather-of-heaven.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "flame-retribution": {
+      "name": "Flame Retribution",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/flame-retribution.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "flask-of-the-oasis": {
+      "name": "Flask of the Oasis",
+      "gold": 1850,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/flask-of-the-oasis.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "fleeting-time": {
+      "name": "Fleeting Time",
+      "gold": 2050,
+      "stats": {
+        "cooldownReductionPct": 15
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/fleeting_time.png",
+        "https://mlbbhub.com/images/items/fleeting-time.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Fleeting%20Time%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "flower-of-hope": {
+      "name": "Flower of Hope",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/flower-of-hope.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "fury-hammer": {
+      "name": "Fury Hammer",
+      "gold": 830,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/fury-hammer.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "genius-wand": {
+      "name": "Genius Wand",
+      "gold": 2000,
+      "stats": {
+        "cooldownReductionPct": 0
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/genius_wand.png",
+        "https://mlbbhub.com/images/items/genius-wand.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Genius%20Wand%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "glowing-wand": {
+      "name": "Glowing Wand",
+      "gold": 2050,
+      "stats": {
+        "cooldownReductionPct": 0
+      },
+      "effect": {
+        "antiheal": {
+          "remainingHealShieldPct": 60,
+          "durationSec": 3,
+          "stackGroup": "Lifebane"
+        }
+      },
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/glowing_wand.png",
+        "https://mlbbhub.com/images/items/glowing-wand.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Glowing%20Wand%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "golden-staff": {
+      "name": "Golden Staff",
+      "gold": 2000,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/golden-staff.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "great-dragon-spear": {
+      "name": "Great Dragon Spear",
+      "gold": 2140,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/great-dragon-spear.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "guardian-helmet": {
+      "name": "Guardian Helmet",
+      "gold": 2500,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/guardian-helmet.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "haass-claws": {
+      "name": "Haas's Claws",
+      "gold": 2020,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/haass-claws.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "healing-necklace": {
+      "name": "Healing Necklace",
+      "gold": 140,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/healing-necklace.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "heros-ring": {
+      "name": "Hero's Ring",
+      "gold": 450,
+      "stats": {
+        "cooldownReductionPct": 5
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/heros-ring.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "holy-crystal": {
+      "name": "Holy Crystal",
+      "gold": 3000,
+      "stats": {
+        "cooldownReductionPct": 0
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/holy_crystal.png",
+        "https://mlbbhub.com/images/items/holy-crystal.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Holy%20Crystal%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "hunter-strike": {
+      "name": "Hunter Strike",
+      "gold": 2010,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/hunter-strike.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "ice-queen-wand": {
+      "name": "Ice Queen Wand",
+      "gold": 2040,
+      "stats": {
+        "cooldownReductionPct": 0
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/ice_queen_wand.png",
+        "https://mlbbhub.com/images/items/ice-queen-wand.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Ice%20Queen%20Wand%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "ice-retribution": {
+      "name": "Ice Retribution",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/ice-retribution.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "immortality": {
+      "name": "Immortality",
+      "gold": 2120,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/immortality.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "iron-hunting-bow": {
+      "name": "Iron Hunting Bow",
+      "gold": 450,
+      "stats": {
+        "cooldownReductionPct": 5
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/iron-hunting-bow.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "javelin": {
+      "name": "Javelin",
+      "gold": 320,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/javelin.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "knife": {
+      "name": "Knife",
+      "gold": 280,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/knife.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "lantern-of-hope": {
+      "name": "Lantern of Hope",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/lantern-of-hope.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "leather-jerkin": {
+      "name": "Leather Jerkin",
+      "gold": 220,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/leather-jerkin.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "legion-sword": {
+      "name": "Legion Sword",
+      "gold": 910,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/legion-sword.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "lightning-truncheon": {
+      "name": "Lightning Truncheon",
+      "gold": 2250,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/lightning_truncheon.png",
+        "https://mlbbhub.com/images/items/lightning-truncheon.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Lightning%20Truncheon%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "magic-blade": {
+      "name": "Magic Blade",
+      "gold": 1050,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/magic-blade.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "magic-boots": {
+      "name": "Magic Boots",
+      "gold": 720,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/magic_boots.png",
+        "https://mlbbhub.com/images/items/magic-boots.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Magic%20Boots%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "magic-necklace": {
+      "name": "Magic Necklace",
+      "gold": 120,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/magic-necklace.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "magic-potion": {
+      "name": "Magic Potion",
+      "gold": 1500,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/magic-potion.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "magic-resist-cloak": {
+      "name": "Magic Resist Cloak",
+      "gold": 220,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/magic-resist-cloak.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "magic-wand": {
+      "name": "Magic Wand",
+      "gold": 820,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/magic-wand.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "malefic-gun": {
+      "name": "Malefic Gun",
+      "gold": 2120,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/malefic-gun.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "malefic-roar": {
+      "name": "Malefic Roar",
+      "gold": 2060,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/malefic-roar.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "molten-essence": {
+      "name": "Molten Essence",
+      "gold": 800,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/molten-essence.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "mystery-codex": {
+      "name": "Mystery Codex",
+      "gold": 300,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/mystery-codex.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "mystic-container": {
+      "name": "Mystic Container",
+      "gold": 500,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/mystic-container.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "ogre-tomahawk": {
+      "name": "Ogre Tomahawk",
+      "gold": 650,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/ogre-tomahawk.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "oracle": {
+      "name": "Oracle",
+      "gold": 1860,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/oracle.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "power-crystal": {
+      "name": "Power Crystal",
+      "gold": 220,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/power-crystal.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "power-potion": {
+      "name": "Power Potion",
+      "gold": 1500,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/power-potion.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "queens-wings": {
+      "name": "Queen's Wings",
+      "gold": 2250,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/queens-wings.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "radiant-armor": {
+      "name": "Radiant Armor",
+      "gold": 1880,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/radiant-armor.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "rapid-boots": {
+      "name": "Rapid Boots",
+      "gold": 720,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/rapid-boots.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "regular-spear": {
+      "name": "Regular Spear",
+      "gold": 600,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/regular-spear.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "rock-potion": {
+      "name": "Rock Potion",
+      "gold": 1500,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/rock-potion.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "rogue-meteor": {
+      "name": "Rogue Meteor",
+      "gold": 900,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/rogue-meteor.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "rose-gold-meteor": {
+      "name": "Rose Gold Meteor",
+      "gold": 2030,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/rose-gold-meteor.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "sea-halberd": {
+      "name": "Sea Halberd",
+      "gold": 2050,
+      "stats": null,
+      "effect": {
+        "antiheal": {
+          "remainingHealShieldPct": 60,
+          "durationSec": 3,
+          "stackGroup": "Lifebane"
+        }
+      },
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/sea-halberd.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "silence-robe": {
+      "name": "Silence Robe",
+      "gold": 1020,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/silence-robe.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "sky-piercer": {
+      "name": "Sky Piercer",
+      "gold": 1500,
+      "stats": {
+        "cooldownReductionPct": 0
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/sky_piercer.png",
+        "https://mlbbhub.com/images/items/sky-piercer.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Sky%20Piercer%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "starlium-scythe": {
+      "name": "Starlium Scythe",
+      "gold": 2120,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/starlium-scythe.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "steel-legplates": {
+      "name": "Steel Legplates",
+      "gold": 630,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/steel-legplates.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "swift-boots": {
+      "name": "Swift Boots",
+      "gold": 720,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/swift-boots.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "swift-crossbow": {
+      "name": "Swift Crossbow",
+      "gold": 1000,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/swift-crossbow.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "throw-forbidden": {
+      "name": "Throw Forbidden",
+      "gold": 0,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/throw-forbidden.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "thunder-belt": {
+      "name": "Thunder Belt",
+      "gold": 1820,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/thunder-belt.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "tome-of-evil": {
+      "name": "Tome of Evil",
+      "gold": 950,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/tome-of-evil.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "tough-boots": {
+      "name": "Tough Boots",
+      "gold": 720,
+      "stats": {
+        "cooldownReductionPct": 0
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/tough_boots.png",
+        "https://mlbbhub.com/images/items/tough-boots.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Tough%20Boots%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "vampire-mallet": {
+      "name": "Vampire Mallet",
+      "gold": 400,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/vampire-mallet.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "vitality-crystal": {
+      "name": "Vitality Crystal",
+      "gold": 300,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/vitality-crystal.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "war-axe": {
+      "name": "War Axe",
+      "gold": 2100,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/war-axe.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "warrior-boots": {
+      "name": "Warrior Boots",
+      "gold": 720,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/warrior-boots.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "wind-of-nature": {
+      "name": "Wind of Nature",
+      "gold": 1910,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/wind-of-nature.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "windtalker": {
+      "name": "Windtalker",
+      "gold": 1880,
+      "stats": null,
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://mlbbhub.com/images/items/windtalker.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "winter-crown": {
+      "name": "Winter Crown",
+      "gold": 1910,
+      "stats": {
+        "cooldownReductionPct": 5
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/winter_crown.png",
+        "https://mlbbhub.com/images/items/winter-crown.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Winter%20Crown%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    },
+    "wishing-lantern": {
+      "name": "Wishing Lantern",
+      "gold": 2250,
+      "stats": {
+        "cooldownReductionPct": 10
+      },
+      "effect": null,
+      "recipe": null,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/wishing_lantern.png",
+        "https://mlbbhub.com/images/items/wishing-lantern.png",
+        "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Wishing%20Lantern%20ML.png"
+      ],
+      "status": "partial_catalog",
+      "source": "https://mlbbhub.com/items"
+    }
+  }
+}

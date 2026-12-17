@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "patch": "2.2.38",
+  "season": 43,
+  "updatedAt": "2026-12-17",
+  "source": "https://mlbbhub.com/spells",
+  "spells": {
+    "retribution": {
+      "name": "Retribution",
+      "cooldownSec": 35,
+      "effect": "Damage creep dan objective; mekanisme khusus jungler",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Fretribution.png&w=128"
+      ]
+    },
+    "flameshot": {
+      "name": "Flameshot",
+      "cooldownSec": 50,
+      "effect": "Proyektil damage jarak jauh dan knockback dekat",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Fflameshot.png&w=128"
+      ]
+    },
+    "inspire": {
+      "name": "Inspire",
+      "cooldownSec": 75,
+      "effect": "Memperkuat basic attack",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Finspire.png&w=128"
+      ]
+    },
+    "sprint": {
+      "name": "Sprint",
+      "cooldownSec": 75,
+      "effect": "Meningkatkan movement speed",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Fsprint.png&w=128"
+      ]
+    },
+    "revitalize": {
+      "name": "Revitalize",
+      "cooldownSec": 75,
+      "effect": "Zona pemulihan HP",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Frevitalize.png&w=128"
+      ]
+    },
+    "aegis": {
+      "name": "Aegis",
+      "cooldownSec": 75,
+      "effect": "Shield",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Faegis.png&w=128"
+      ]
+    },
+    "petrify": {
+      "name": "Petrify",
+      "cooldownSec": 75,
+      "effect": "CC area jarak dekat",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Fpetrify.png&w=128"
+      ]
+    },
+    "vengeance": {
+      "name": "Vengeance",
+      "cooldownSec": 75,
+      "effect": "Reduksi damage dan pantulan damage",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Fvengeance.png&w=128"
+      ]
+    },
+    "arrival": {
+      "name": "Arrival",
+      "cooldownSec": 75,
+      "effect": "Teleport ke unit atau struktur sekutu yang valid",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Farrival.png&w=128"
+      ]
+    },
+    "execute": {
+      "name": "Execute",
+      "cooldownSec": 90,
+      "effect": "Damage tambahan untuk target HP rendah",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Fexecute.png&w=128"
+      ]
+    },
+    "purify": {
+      "name": "Purify",
+      "cooldownSec": 90,
+      "effect": "Cleanse dan control immunity; tidak menghapus suppression",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Fpurify.png&w=128"
+      ]
+    },
+    "flicker": {
+      "name": "Flicker",
+      "cooldownSec": 120,
+      "effect": "Blink jarak pendek",
+      "parameters": null,
+      "imageUrls": [
+        "https://mlbb-knowledge.vercel.app/_next/image?q=75&url=%2Fmlbb%2Fbattle-spells%2Fflicker.png&w=128"
+      ]
+    }
+  },
+  "coverage": "12 spell; cooldown dasar dan ringkasan efek, formula belum lengkap"
+}
