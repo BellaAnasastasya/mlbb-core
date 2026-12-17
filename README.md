@@ -39,3 +39,5 @@ Edit file yang relevan, pertahankan schemaVersion 1 untuk perubahan kompatibel, 
 
 ## Pengujian
 JSON dan schema lolos validasi; JavaScript lolos node --check. Loader diuji dengan fetch dan localStorage mock (online, offline, merge). Belum diuji di browser/PWA nyata atau GitHub repo pengguna. Tidak ada Lab yang diubah dalam paket ini.
+
+V1.1: unggah database-item.json dan database-hero.json yang diperbarui jika belum memiliki perubahan sendiri. Jangan timpa edit sendiri tanpa merge. Data bersumber dari MLBBHub, bukan audit in-game.

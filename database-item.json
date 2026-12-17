@@ -4,7 +4,7 @@
   "season": 43,
   "updatedAt": "2026-12-17",
   "source": "https://mlbbhub.com/items",
-  "coverage": "104 katalog; statistik parsial, null = belum diisi; harga dari listing 16 Desember; CDR lama 16 item dari Lab",
+  "coverage": "104 katalog; 16 item Gord diperkaya dari MLBBHub 16 Des 2026; statistik lain, formula dan resep masih parsial. CDR warisan Lab kecuali yang terkonfirmasi.",
   "items": {
     "allow-throw": {
       "name": "Allow Throw",
@@ -34,17 +34,20 @@
       "name": "Arcane Boots",
       "gold": 720,
       "stats": {
-        "cooldownReductionPct": 0
+        "cooldownReductionPct": 0,
+        "magicPower": 15,
+        "magicPenetration": 10,
+        "movementSpeed": 40
       },
-      "effect": null,
+      "effect": "Magic Penetration",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/arcane_boots.png",
         "https://mlbbhub.com/images/items/arcane-boots.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Arcane%20Boots%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/arcane-boots"
     },
     "ares-belt": {
       "name": "Ares Belt",
@@ -148,17 +151,18 @@
       "name": "Blood Wings",
       "gold": 2100,
       "stats": {
-        "cooldownReductionPct": 0
+        "cooldownReductionPct": 0,
+        "magicPower": 90
       },
-      "effect": null,
+      "effect": "Guard",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/blood_wings.png",
         "https://mlbbhub.com/images/items/blood-wings.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Blood%20Wings%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/blood-wings"
     },
     "bloody-retribution": {
       "name": "Bloody Retribution",
@@ -240,17 +244,20 @@
       "name": "Clock of Destiny",
       "gold": 2030,
       "stats": {
-        "cooldownReductionPct": 10
+        "cooldownReductionPct": 10,
+        "hp": 400,
+        "mana": 400,
+        "magicPower": 45
       },
-      "effect": null,
+      "effect": "Destiny",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/clock_of_destiny.png",
         "https://mlbbhub.com/images/items/clock-of-destiny.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Clock%20of%20Destiny%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/clock-of-destiny"
     },
     "conceal": {
       "name": "Conceal",
@@ -352,17 +359,28 @@
       "name": "Divine Glaive",
       "gold": 1970,
       "stats": {
-        "cooldownReductionPct": 0
+        "cooldownReductionPct": 0,
+        "magicPower": 60,
+        "magicPenetrationPct": 40
       },
-      "effect": null,
-      "recipe": null,
+      "effect": "Spellbreaker",
+      "recipe": {
+        "components": [
+          "magic-wand"
+        ],
+        "combineGold": 1150
+      },
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/divine_glaive.png",
         "https://mlbbhub.com/images/items/divine-glaive.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Divine%20Glaive%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/divine-glaive",
+      "parameters": {
+        "penetrationPctPerEnemyMagicDefense": 0.1,
+        "bonusPenetrationCapPct": 20
+      }
     },
     "dominance-ice": {
       "name": "Dominance Ice",
@@ -410,17 +428,31 @@
       "name": "Enchanted Talisman",
       "gold": 2070,
       "stats": {
-        "cooldownReductionPct": 15
+        "cooldownReductionPct": 15,
+        "magicPower": 75,
+        "hp": 300
       },
-      "effect": null,
-      "recipe": null,
+      "effect": "Mana Spring / Magic Mastery",
+      "recipe": {
+        "components": [
+          "tome-of-evil",
+          "magic-necklace",
+          "magic-wand"
+        ],
+        "combineGold": 180
+      },
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/enchanted_talisman.png",
         "https://mlbbhub.com/images/items/enchanted-talisman.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Enchanted%20Talisman%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/enchanted-talisman",
+      "parameters": {
+        "manaRestorePct": 15,
+        "manaRestoreIntervalSec": 10,
+        "cdrCapBonusPct": 5
+      }
     },
     "encourage": {
       "name": "Encourage",
@@ -528,17 +560,18 @@
       "name": "Fleeting Time",
       "gold": 2050,
       "stats": {
-        "cooldownReductionPct": 15
+        "cooldownReductionPct": 15,
+        "hp": 600
       },
-      "effect": null,
+      "effect": "Timestream",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/fleeting_time.png",
         "https://mlbbhub.com/images/items/fleeting-time.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Fleeting%20Time%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/fleeting-time"
     },
     "flower-of-hope": {
       "name": "Flower of Hope",
@@ -568,39 +601,42 @@
       "name": "Genius Wand",
       "gold": 2000,
       "stats": {
-        "cooldownReductionPct": 0
+        "cooldownReductionPct": 0,
+        "magicPower": 75,
+        "movementSpeedPct": 5
       },
-      "effect": null,
+      "effect": "Magic",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/genius_wand.png",
         "https://mlbbhub.com/images/items/genius-wand.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Genius%20Wand%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/genius-wand"
     },
     "glowing-wand": {
       "name": "Glowing Wand",
       "gold": 2050,
       "stats": {
-        "cooldownReductionPct": 0
+        "cooldownReductionPct": 0,
+        "hp": 300,
+        "magicPower": 60,
+        "movementSpeedPct": 5
       },
-      "effect": {
-        "antiheal": {
-          "remainingHealShieldPct": 60,
-          "durationSec": 3,
-          "stackGroup": "Lifebane"
-        }
-      },
+      "effect": "Scorch / Lifebane",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/glowing_wand.png",
         "https://mlbbhub.com/images/items/glowing-wand.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Glowing%20Wand%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/glowing-wand",
+      "parameters": {
+        "enemyShieldAndRegenMultiplier": 0.6,
+        "durationSec": 3
+      }
     },
     "golden-staff": {
       "name": "Golden Staff",
@@ -682,17 +718,18 @@
       "name": "Holy Crystal",
       "gold": 3000,
       "stats": {
-        "cooldownReductionPct": 0
+        "cooldownReductionPct": 0,
+        "magicPower": 165
       },
-      "effect": null,
+      "effect": "Mystery",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/holy_crystal.png",
         "https://mlbbhub.com/images/items/holy-crystal.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Holy%20Crystal%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/holy-crystal"
     },
     "hunter-strike": {
       "name": "Hunter Strike",
@@ -712,17 +749,20 @@
       "name": "Ice Queen Wand",
       "gold": 2040,
       "stats": {
-        "cooldownReductionPct": 0
+        "cooldownReductionPct": 0,
+        "hp": 300,
+        "magicPower": 60,
+        "spellVampPct": 10
       },
-      "effect": null,
+      "effect": "Ice Bound",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/ice_queen_wand.png",
         "https://mlbbhub.com/images/items/ice-queen-wand.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Ice%20Queen%20Wand%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/ice-queen-wand"
     },
     "ice-retribution": {
       "name": "Ice Retribution",
@@ -826,17 +866,19 @@
       "name": "Lightning Truncheon",
       "gold": 2250,
       "stats": {
-        "cooldownReductionPct": 10
+        "cooldownReductionPct": 10,
+        "mana": 400,
+        "magicPower": 75
       },
-      "effect": null,
+      "effect": "Resonate",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/lightning_truncheon.png",
         "https://mlbbhub.com/images/items/lightning-truncheon.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Lightning%20Truncheon%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/lightning-truncheon"
     },
     "magic-blade": {
       "name": "Magic Blade",
@@ -854,17 +896,19 @@
       "name": "Magic Boots",
       "gold": 720,
       "stats": {
-        "cooldownReductionPct": 10
+        "cooldownReductionPct": 10,
+        "hp": 150,
+        "movementSpeed": 40
       },
-      "effect": null,
+      "effect": "CD Reduction",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/magic_boots.png",
         "https://mlbbhub.com/images/items/magic-boots.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Magic%20Boots%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/magic-boots"
     },
     "magic-necklace": {
       "name": "Magic Necklace",
@@ -1142,17 +1186,18 @@
       "name": "Sky Piercer",
       "gold": 1500,
       "stats": {
-        "cooldownReductionPct": 0
+        "cooldownReductionPct": 0,
+        "movementSpeed": 15
       },
-      "effect": null,
+      "effect": "Lethality",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/sky_piercer.png",
         "https://mlbbhub.com/images/items/sky-piercer.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Sky%20Piercer%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/sky-piercer"
     },
     "starlium-scythe": {
       "name": "Starlium Scythe",
@@ -1246,17 +1291,19 @@
       "name": "Tough Boots",
       "gold": 720,
       "stats": {
-        "cooldownReductionPct": 0
+        "cooldownReductionPct": 0,
+        "magicDefense": 18,
+        "movementSpeed": 40
       },
-      "effect": null,
+      "effect": "Fortitude",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/tough_boots.png",
         "https://mlbbhub.com/images/items/tough-boots.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Tough%20Boots%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/tough-boots"
     },
     "vampire-mallet": {
       "name": "Vampire Mallet",
@@ -1336,33 +1383,37 @@
       "name": "Winter Crown",
       "gold": 1910,
       "stats": {
-        "cooldownReductionPct": 5
+        "cooldownReductionPct": 5,
+        "hp": 400
       },
-      "effect": null,
+      "effect": "Frozen",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/winter_crown.png",
         "https://mlbbhub.com/images/items/winter-crown.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Winter%20Crown%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/winter-crown"
     },
     "wishing-lantern": {
       "name": "Wishing Lantern",
       "gold": 2250,
       "stats": {
-        "cooldownReductionPct": 10
+        "cooldownReductionPct": 10,
+        "magicPower": 75,
+        "mana": 400
       },
-      "effect": null,
+      "effect": "Butterfly Goddess",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/wishing_lantern.png",
         "https://mlbbhub.com/images/items/wishing-lantern.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Wishing%20Lantern%20ML.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "partial_stats",
+      "source": "https://mlbbhub.com/items/wishing-lantern"
     }
-  }
+  },
+  "coreVersion": "1.1"
 }
