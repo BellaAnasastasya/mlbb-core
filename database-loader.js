@@ -54,5 +54,16 @@
     if (Object.hasOwn(matchup,'magicDefenseRisk')) result.durabilityProfile.magicDefenseRisk=matchup.magicDefenseRisk;
     return result;
   }
-  root.MLBBCore=Object.freeze({load,validate,mergeHero});
+  // Keep legacy names/IDs in draft rules; use itemLabel for rendering only.
+  function itemLabel(item) { return item?.displayName || item?.name || ''; }
+  function findItem(doc, idOrName) {
+    const items = doc?.items || {};
+    const key = String(idOrName ?? '').trim().toLowerCase();
+    return items[idOrName] || Object.values(items).find(item =>
+      [item.name, item.displayName, ...(item.aliases || [])].some(
+        name => typeof name === 'string' && name.toLowerCase() === key
+      )
+    ) || null;
+  }
+  root.MLBBCore=Object.freeze({load,validate,mergeHero,itemLabel,findItem});
 })(globalThis);

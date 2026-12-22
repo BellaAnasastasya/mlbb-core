@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "patch": "2.2.38",
   "season": 43,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-22",
   "source": "https://mlbbhub.com/emblems",
   "emblems": {
     "basic-common": {
@@ -11,7 +11,11 @@
         "hybridRegen": 12,
         "hp": 275,
         "adaptiveAttack": 22
-      }
+      },
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Fbasic-common.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "tank": {
       "name": "Tank",
@@ -19,7 +23,11 @@
         "hp": 500,
         "hybridDefense": 10,
         "hpRegen": 4
-      }
+      },
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Fcustom-tank.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "assassin": {
       "name": "Assassin",
@@ -27,7 +35,11 @@
         "adaptivePenetration": 14,
         "adaptiveAttack": 10,
         "movementSpeedPct": 3
-      }
+      },
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Fcustom-assassin.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "mage": {
       "name": "Mage",
@@ -35,7 +47,11 @@
         "magicPower": 30,
         "cooldownReductionPct": 5,
         "magicPenetration": 8
-      }
+      },
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Fcustom-mage.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "fighter": {
       "name": "Fighter",
@@ -43,7 +59,11 @@
         "hybridLifestealPct": 10,
         "adaptiveAttack": 16,
         "hybridDefense": 8
-      }
+      },
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Fcustom-fighter.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "support": {
       "name": "Support",
@@ -51,7 +71,11 @@
         "healingEffectPct": 12,
         "cooldownReductionPct": 10,
         "movementSpeedPct": 6
-      }
+      },
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Fcustom-support.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "marksman": {
       "name": "Marksman",
@@ -61,11 +85,13 @@
         "adaptivePenetrationPct": 10
       },
       "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Fcustom-marksman.webp&w=128",
         "https://mlbbhub.com/images/emblems/marksman.webp",
         "https://mlbbhub.com/images/emblems/marksman.png",
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-emblem/marksman.png",
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-emblem/marksman_emblem.png"
-      ]
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     }
   },
   "talents": {
@@ -75,8 +101,13 @@
       "parameters": {
         "adaptiveAttack": 16
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Tambahan 16 adaptive attack.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fthrill.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "swift": {
       "name": "Swift",
@@ -84,8 +115,13 @@
       "parameters": {
         "attackSpeedPct": 10
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Tambahan attack speed 10%.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fswift.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "vitality": {
       "name": "Vitality",
@@ -93,8 +129,13 @@
       "parameters": {
         "hp": 225
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Tambahan 225 HP.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fvitality.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "rupture": {
       "name": "Rupture",
@@ -102,8 +143,13 @@
       "parameters": {
         "adaptivePenetration": 5
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Tambahan 5 adaptive penetration.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Frupture.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "inspire": {
       "name": "Inspire",
@@ -112,8 +158,13 @@
         "cooldownReductionPct": 5,
         "manaRegen": 2
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Tambahan 5% CDR dan 2 mana regen.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Finspire-talent.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "firmness": {
       "name": "Firmness",
@@ -122,8 +173,13 @@
         "physicalDefense": 8,
         "magicDefense": 8
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Tambahan 8 physical dan magic defense.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Ffirmness.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "agility": {
       "name": "Agility",
@@ -131,8 +187,13 @@
       "parameters": {
         "movementSpeedPct": 4
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Tambahan movement speed 4%.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fagility.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "fatal": {
       "name": "Fatal",
@@ -141,8 +202,13 @@
         "critChancePct": 5,
         "critDamagePct": 5
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Tambahan 5% critical chance dan 5% critical damage.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Ffatal.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "wilderness-blessing": {
       "name": "Wilderness Blessing",
@@ -150,8 +216,13 @@
       "parameters": {
         "jungleRiverMovePct": 10
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Movement speed meningkat di jungle dan river; bonus berkurang saat melawan hero.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fwilderness-blessing.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "seasoned-hunter": {
       "name": "Seasoned Hunter",
@@ -159,8 +230,13 @@
       "parameters": {
         "lordTurtleDamagePct": 15
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Damage ke Lord/Turtle meningkat 15%; bonus lebih rendah untuk creep biasa.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fseasoned-hunter.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "tenacity": {
       "name": "Tenacity",
@@ -169,8 +245,13 @@
         "lowHpThresholdPct": 50,
         "damageReductionPct": 5
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Ketahanan meningkat ketika HP rendah.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Ftenacity.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "master-assassin": {
       "name": "Master Assassin",
@@ -178,8 +259,13 @@
       "parameters": {
         "isolatedDamagePct": 7
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Damage meningkat terhadap target terisolasi.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fmaster-assassin.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "bargain-hunter": {
       "name": "Bargain Hunter",
@@ -187,8 +273,13 @@
       "parameters": {
         "priceMultiplierPct": 95
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Harga equipment menjadi 95% dari harga dasar.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fbargain-hunter.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "festival-of-blood": {
       "name": "Festival of Blood",
@@ -198,8 +289,13 @@
         "perStackPct": 0.5,
         "maxStacks": 12
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Spell vamp 6%; kill memberi tambahan 0,5 poin persentase, maksimal 12 stack.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Ffestival-of-blood.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "pull-yourself-together": {
       "name": "Pull Yourself Together",
@@ -209,8 +305,13 @@
         "perStackPct": 1,
         "maxStacks": 8
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Mengurangi cooldown battle spell dan item aktif; bonus bertambah melalui stack kill.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fpull-yourself-together.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "weapon-master": {
       "name": "Weapon Master",
@@ -218,8 +319,13 @@
       "parameters": {
         "attackBonusPct": 8
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Menambah atribut attack dari equipment, emblem, talent dan skill.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fweapon-master.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "impure-rage": {
       "name": "Impure Rage",
@@ -229,8 +335,13 @@
         "manaRestorePct": 2,
         "cooldownSec": 5
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Skill menambah adaptive damage berdasarkan max HP target, sekaligus memulihkan mana.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fimpure-rage.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "quantum-charge": {
       "name": "Quantum Charge",
@@ -239,8 +350,13 @@
         "movementSpeedPct": 30,
         "cooldownSec": 10
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Basic attack memicu pemulihan HP dan movement speed sementara.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fquantum-charge.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "war-cry": {
       "name": "War Cry",
@@ -250,8 +366,13 @@
         "durationSec": 6,
         "cooldownSec": 6
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Meningkatkan damage setelah serangkaian serangan.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fwar-cry.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "temporal-reign": {
       "name": "Temporal Reign",
@@ -260,8 +381,13 @@
         "durationSec": 4,
         "cooldownSec": 20
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Setelah ultimate, skill lain memperoleh percepatan cooldown sementara.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Ftemporal-reign.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "concussive-blast": {
       "name": "Concussive Blast",
@@ -271,8 +397,13 @@
         "maxHpScalingPct": 8,
         "cooldownSec": 15
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Basic attack berikutnya memicu magic damage area berdasarkan HP pengguna.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fconcussive-blast.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "killing-spree": {
       "name": "Killing Spree",
@@ -283,8 +414,13 @@
         "movementSpeedPct": 20,
         "cooldownSec": 30
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Damage terhadap hero ber-HP rendah memicu pemulihan HP yang hilang dan movement speed.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fkilling-spree.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "lethal-ignition": {
       "name": "Lethal Ignition",
@@ -292,8 +428,13 @@
       "parameters": {
         "cooldownSec": 15
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Hit berulang dengan damage yang cukup besar memicu adaptive damage tambahan.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Flethal-ignition.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "brave-smite": {
       "name": "Brave Smite",
@@ -302,8 +443,13 @@
         "maxHpRestorePct": 5,
         "cooldownSec": 6
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Damage skill ke hero memicu pemulihan HP.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fbrave-smite.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "focusing-mark": {
       "name": "Focusing Mark",
@@ -314,8 +460,13 @@
         "durationSec": 3,
         "cooldownSec": 4
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Setelah memberi damage ke hero, membantu damage dan movement speed sekutu.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Ffocusing-mark.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     },
     "weakness-finder": {
       "name": "Weakness Finder",
@@ -326,9 +477,15 @@
         "durationSec": 1,
         "cooldownSec": 10
       },
-      "status": "partial_effect",
-      "effect": null
+      "status": "partial_effect_summary",
+      "effect": "Basic attack memperlambat movement dan attack speed target sementara.",
+      "effectSource": "https://mlbb.tools/emblems",
+      "imageUrls": [
+        "https://mlbb.tools/_next/image?q=75&url=%2Femblems%2Ftalents%2Fweakness-finder.webp&w=128"
+      ],
+      "imageStatus": "source_link_found_not_pwa_tested"
     }
   },
-  "coverage": "Nama dan atribut; parameter efek parsial, bukan simulator lengkap"
+  "coverage": "7 emblem dan 26 talent; ringkasan efek ditambahkan, parameter lama dipertahankan. Status image per entri: sumber ditemukan atau kandidat belum diverifikasi.",
+  "coreVersion": "1.2-audit"
 }

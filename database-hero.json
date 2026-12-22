@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "patch": "2.2.38",
   "season": 43,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-22",
   "source": "Gord Lab V14.2 runtime (koreksi JS diterapkan); belum audit ulang in-game",
   "heroes": {
     "Aamon": {
@@ -3849,8 +3849,9 @@
           "ccDuration": 1,
           "ccRange": "menengah",
           "condition": "Stun target utama",
-          "confidence": "Referensi deskripsi skill; belum diuji in-game",
-          "skill": "S2"
+          "confidence": "Referensi deskripsi skill publik; belum diuji in-game.",
+          "skill": "S2",
+          "durationSource": "https://mlbb.tools/heroes/eudora"
         }
       ],
       "damageProfile": {
@@ -4243,8 +4244,9 @@
           "ccDuration": 1.8,
           "ccRange": "dekat/unknown",
           "condition": "Target terkunci oleh ultimate",
-          "confidence": "Referensi deskripsi skill; belum diuji in-game",
-          "skill": "S3"
+          "confidence": "Referensi deskripsi skill publik; belum diuji in-game.",
+          "skill": "S3",
+          "durationSource": "https://mlbb.tools/heroes/franco?tier=glory"
         }
       ],
       "damageProfile": {
@@ -7053,10 +7055,12 @@
           "interruptsChannel": false,
           "purifiable": false,
           "blocksFlicker": true,
-          "ccDuration": null,
+          "ccDuration": 2.5,
           "ccRange": "menengah",
           "condition": "situasional",
-          "confidence": "heuristik per tipe; durasi belum diverifikasi"
+          "confidence": "Referensi deskripsi skill publik; belum diuji in-game.",
+          "skill": "S3",
+          "durationSource": "https://mlbb.tools/heroes/kaja?tier=mythic"
         }
       ],
       "damageProfile": {
@@ -11464,8 +11468,10 @@
           "ccDuration": 1.2,
           "ccRange": "menengah",
           "condition": "Ultimate mengenai target",
-          "confidence": "Referensi deskripsi skill; belum diuji in-game",
-          "skill": "S3"
+          "confidence": "Referensi deskripsi skill publik; belum diuji in-game.",
+          "skill": "S3",
+          "durationSource": "https://mlbb.tools/heroes/saber?tier=epic",
+          "resilienceApplies": false
         }
       ],
       "damageProfile": {
@@ -12288,10 +12294,12 @@
           "interruptsChannel": true,
           "purifiable": true,
           "blocksFlicker": true,
-          "ccDuration": null,
+          "ccDuration": 0.6,
           "ccRange": "menengah",
           "condition": "situasional",
-          "confidence": "heuristik per tipe; durasi belum diverifikasi"
+          "confidence": "Referensi deskripsi skill publik; belum diuji in-game.",
+          "skill": "S2 recast",
+          "durationSource": "https://mlbb.tools/heroes/tigreal"
         },
         {
           "type": "pull",
@@ -12308,10 +12316,12 @@
           "interruptsChannel": true,
           "purifiable": true,
           "blocksFlicker": true,
-          "ccDuration": null,
+          "ccDuration": 1.8,
           "ccRange": "menengah",
           "condition": "situasional",
-          "confidence": "heuristik per tipe; durasi belum diverifikasi"
+          "confidence": "Referensi deskripsi skill publik; belum diuji in-game.",
+          "skill": "S3",
+          "durationSource": "https://mlbb.tools/heroes/tigreal"
         }
       ],
       "damageProfile": {
@@ -13998,5 +14008,7 @@
       ],
       "imageStatus": "candidate_not_retested"
     }
-  }
+  },
+  "coreVersion": "1.2-audit",
+  "durationCoverage": "Durasi per skill jika tersedia; nilai null belum terverifikasi. Jangan menebak durasi dari tipe CC."
 }

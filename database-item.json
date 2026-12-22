@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "patch": "2.2.38",
   "season": 43,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-22",
   "source": "https://mlbbhub.com/items",
-  "coverage": "104 katalog; 16 item Gord diperkaya dari MLBBHub 16 Des 2026; statistik lain, formula dan resep masih parsial. CDR warisan Lab kecuali yang terkonfirmasi.",
+  "coverage": "Audit parsial 2.2.38: 42 item diperiksa dengan referensi komunitas; entri lain tetap legacy/partial. Null bukan nol. displayName untuk UI, name dan ID legacy untuk logic.",
   "items": {
     "allow-throw": {
       "name": "Allow Throw",
@@ -16,19 +16,39 @@
         "https://mlbbhub.com/images/items/allow-throw.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Allow Throw",
+      "aliases": [
+        "Allow Throw"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "antique-cuirass": {
       "name": "Antique Cuirass",
       "gold": 2170,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "hp": 920,
+        "physicalDefense": 40,
+        "hpRegen": 4
+      },
+      "effect": "Terkena skill mengurangi physical damage dari penyerang; bisa menumpuk hingga tiga kali.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/antique-cuirass.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/antique-cuirass",
+      "effectSummary": "Terkena skill mengurangi physical damage dari penyerang; bisa menumpuk hingga tiga kali.",
+      "effectParameters": {
+        "physicalDamageReductionPerStackPct": 6,
+        "durationSec": 2,
+        "maxStacks": 3
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Antique Cuirass",
+      "aliases": [
+        "Antique Cuirass"
+      ]
     },
     "arcane-boots": {
       "name": "Arcane Boots",
@@ -47,7 +67,12 @@
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Arcane%20Boots%20ML.png"
       ],
       "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/arcane-boots"
+      "source": "https://mlbbhub.com/items/arcane-boots",
+      "displayName": "Arcane Boots",
+      "aliases": [
+        "Arcane Boots"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "ares-belt": {
       "name": "Ares Belt",
@@ -59,99 +84,203 @@
         "https://mlbbhub.com/images/items/ares-belt.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Ares Belt",
+      "aliases": [
+        "Ares Belt"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "athenas-shield": {
       "name": "Athena's Shield",
       "gold": 2150,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "hp": 900,
+        "magicDefense": 48,
+        "hpRegen": 2
+      },
+      "effect": "Saat terkena magic damage hero, mengurangi magic damage masuk 25% selama 3 detik; aktif kembali setelah 5 detik di luar combat.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/athenas-shield.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/valkyrie-s-shield",
+      "effectSummary": "Saat terkena magic damage hero, mengurangi magic damage masuk 25% selama 3 detik; aktif kembali setelah 5 detik di luar combat.",
+      "effectParameters": {
+        "magicDamageReductionPct": 25,
+        "durationSec": 3,
+        "outOfCombatResetSec": 5
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Valkyrie's Shield",
+      "aliases": [
+        "Athena's Shield",
+        "Valkyrie's Shield"
+      ]
     },
     "azure-blade": {
       "name": "Azure Blade",
       "gold": 600,
       "stats": {
-        "cooldownReductionPct": 5
+        "cooldownReductionPct": 5,
+        "manaRegen": 5
       },
-      "effect": null,
+      "effect": "Basic attack setelah skill menambahkan 50 true damage.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/azure-blade.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/azure-blade",
+      "effectSummary": "Basic attack setelah skill menambahkan 50 true damage.",
+      "effectParameters": {
+        "trueDamage": 50,
+        "triggerWindowSec": 3,
+        "cooldownSec": 1.5
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Azure Blade",
+      "aliases": [
+        "Azure Blade"
+      ]
     },
     "berserkers-fury": {
       "name": "Berserker's Fury",
       "gold": 2390,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "physicalAttack": 60,
+        "critChancePct": 25,
+        "critDamageBonusPct": 30
+      },
+      "effect": "Meningkatkan critical damage; basic attack kritikal memicu tambahan true damage.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/berserkers-fury.webp",
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/berserkers_fury.png",
         "https://mlbbhub.com/images/items/berserkers-fury.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/berserker-s-fury",
+      "effectSummary": "Meningkatkan critical damage; basic attack kritikal memicu tambahan true damage.",
+      "effectParameters": {
+        "critDamageBonusPct": 30,
+        "critPreMitigationTrueDamagePct": 12
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Berserker's Fury",
+      "aliases": [
+        "Berserker's Fury"
+      ]
     },
     "black-ice-shield": {
       "name": "Black Ice Shield",
       "gold": 780,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "physicalDefense": 20,
+        "magicDefense": 20
+      },
+      "effect": "Menambah hybrid defense berdasarkan jumlah hero musuh di sekitar.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/black-ice-shield.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/black-ice-shield",
+      "effectSummary": "Menambah hybrid defense berdasarkan jumlah hero musuh di sekitar.",
+      "effectParameters": {
+        "hybridDefensePerEnemy": 4,
+        "maxExtraHybridDefense": 20
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Black Ice Shield",
+      "aliases": [
+        "Black Ice Shield"
+      ]
     },
     "blade-armor": {
       "name": "Blade Armor",
       "gold": 1910,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "physicalDefense": 80
+      },
+      "effect": "Mengurangi critical damage yang diterima dan memantulkan sebagian damage basic attack, disertai slow.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/blade-armor.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/blade-armor",
+      "effectSummary": "Mengurangi critical damage yang diterima dan memantulkan sebagian damage basic attack, disertai slow.",
+      "effectParameters": {
+        "critDamageReductionPct": 20,
+        "slowPct": 15,
+        "slowDurationSec": 1
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Blade Armor",
+      "aliases": [
+        "Blade Armor"
+      ]
     },
     "blade-of-despair": {
       "name": "Blade of Despair",
       "gold": 3010,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "physicalAttack": 160,
+        "movementSpeedPct": 5
+      },
+      "effect": "Menyerang lawan non-minion dengan HP di bawah 50% meningkatkan physical attack 25% selama dua detik.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/blade-of-despair.webp",
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/blade_of_despair.png",
         "https://mlbbhub.com/images/items/blade-of-despair.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/blade-of-despair",
+      "effectSummary": "Menyerang lawan non-minion dengan HP di bawah 50% meningkatkan physical attack 25% selama dua detik.",
+      "effectParameters": {
+        "targetHpBelowPct": 50,
+        "attackBonusPct": 25,
+        "durationSec": 2
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Blade of Despair",
+      "aliases": [
+        "Blade of Despair"
+      ]
     },
     "blade-of-the-heptaseas": {
       "name": "Blade of the Heptaseas",
       "gold": 1950,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "physicalAttack": 70,
+        "hp": 250,
+        "physicalPenetration": 15
+      },
+      "effect": "Setelah lima detik tidak menerima atau memberi damage, basic attack berikutnya menambah physical damage dan slow.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/blade-of-the-heptaseas.webp",
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/blade_of_the_heptaseas.png",
         "https://mlbbhub.com/images/items/blade-of-the-heptaseas.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/blade-of-the-heptaseas",
+      "effectSummary": "Setelah lima detik tidak menerima atau memberi damage, basic attack berikutnya menambah physical damage dan slow.",
+      "effectParameters": {
+        "outOfCombatSec": 5,
+        "bonusDamageBase": 160,
+        "physicalAttackScalingPct": 40,
+        "slowPct": 40,
+        "slowSec": 1.5
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Blade of the Heptaseas",
+      "aliases": [
+        "Blade of the Heptaseas"
+      ]
     },
     "blood-wings": {
       "name": "Blood Wings",
@@ -167,8 +296,19 @@
         "https://mlbbhub.com/images/items/blood-wings.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Blood%20Wings%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/blood-wings"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/blood-wings",
+      "effectSummary": "Memberikan shield yang pulih berkala dan movement speed selama shield aktif.",
+      "effectParameters": {
+        "shieldBase": 800,
+        "magicPowerScalingPct": 100,
+        "shieldResetSec": 20
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Blood Wings",
+      "aliases": [
+        "Blood Wings"
+      ]
     },
     "bloody-retribution": {
       "name": "Bloody Retribution",
@@ -180,7 +320,12 @@
         "https://mlbbhub.com/images/items/bloody-retribution.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Bloody Retribution",
+      "aliases": [
+        "Bloody Retribution"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "book-of-sages": {
       "name": "Book of Sages",
@@ -194,7 +339,12 @@
         "https://mlbbhub.com/images/items/book-of-sages.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Book of Sages",
+      "aliases": [
+        "Book of Sages"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "boots": {
       "name": "Boots",
@@ -206,7 +356,12 @@
         "https://mlbbhub.com/images/items/boots.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Boots",
+      "aliases": [
+        "Boots"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "broken-heart": {
       "name": "Broken Heart",
@@ -218,21 +373,41 @@
         "https://mlbbhub.com/images/items/broken-heart.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Broken Heart",
+      "aliases": [
+        "Broken Heart"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "brute-force-breastplate": {
       "name": "Brute Force Breastplate",
       "gold": 2070,
       "stats": {
-        "cooldownReductionPct": 10
+        "cooldownReductionPct": 10,
+        "hp": 800,
+        "physicalDefense": 20
       },
-      "effect": null,
+      "effect": "Combat menumpuk adaptive attack dan movement speed; stack penuh mengurangi durasi CC yang dapat dipengaruhi resilience.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/brute-force-breastplate.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/brute-force-breastplate",
+      "effectSummary": "Combat menumpuk adaptive attack dan movement speed; stack penuh mengurangi durasi CC yang dapat dipengaruhi resilience.",
+      "effectParameters": {
+        "adaptiveAttackPerStack": 8,
+        "movementSpeedPerStackPct": 2,
+        "maxStacks": 6,
+        "durationSec": 4,
+        "ccDurationReductionPct": 25
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Brute Force Breastplate",
+      "aliases": [
+        "Brute Force Breastplate"
+      ]
     },
     "chastise-pauldron": {
       "name": "Chastise Pauldron",
@@ -244,7 +419,12 @@
         "https://mlbbhub.com/images/items/chastise-pauldron.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Chastise Pauldron",
+      "aliases": [
+        "Chastise Pauldron"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "clock-of-destiny": {
       "name": "Clock of Destiny",
@@ -262,8 +442,21 @@
         "https://mlbbhub.com/images/items/clock-of-destiny.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Clock%20of%20Destiny%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/clock-of-destiny"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/clock-of-destiny",
+      "effectSummary": "Magic damage menumpuk hybrid defense; HP atau mana rendah memicu pemulihan.",
+      "effectParameters": {
+        "maxStacks": 6,
+        "stackDurationSec": 5,
+        "hpManaThresholdPct": 50,
+        "restorePct": 15,
+        "cooldownSec": 60
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Clock of Destiny",
+      "aliases": [
+        "Clock of Destiny"
+      ]
     },
     "conceal": {
       "name": "Conceal",
@@ -275,19 +468,40 @@
         "https://mlbbhub.com/images/items/conceal.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Conceal",
+      "aliases": [
+        "Conceal"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "concentrated-energy": {
       "name": "Concentrated Energy",
       "gold": 2020,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "magicPower": 75,
+        "hp": 400,
+        "hybridLifestealPct": 20
+      },
+      "effect": "Magic hit menambah magic power; stack penuh memperkuat magic damage.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/concentrated-energy.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/concentrated-energy",
+      "effectSummary": "Magic hit menambah magic power; stack penuh memperkuat magic damage.",
+      "effectParameters": {
+        "magicPowerPerStack": 5,
+        "maxStacks": 6,
+        "fullStackMagicDamageBonusPct": 12,
+        "durationSec": 5
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Concentrated Energy",
+      "aliases": [
+        "Concentrated Energy"
+      ]
     },
     "corrosion-scythe": {
       "name": "Corrosion Scythe",
@@ -299,7 +513,12 @@
         "https://mlbbhub.com/images/items/corrosion-scythe.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Corrosion Scythe",
+      "aliases": [
+        "Corrosion Scythe"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "cursed-helmet": {
       "name": "Cursed Helmet",
@@ -311,7 +530,12 @@
         "https://mlbbhub.com/images/items/cursed-helmet.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Cursed Helmet",
+      "aliases": [
+        "Cursed Helmet"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "dagger": {
       "name": "Dagger",
@@ -323,7 +547,12 @@
         "https://mlbbhub.com/images/items/dagger.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Dagger",
+      "aliases": [
+        "Dagger"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "demon-boots": {
       "name": "Demon Boots",
@@ -335,7 +564,12 @@
         "https://mlbbhub.com/images/items/demon-boots.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Demon Boots",
+      "aliases": [
+        "Demon Boots"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "demon-hunter-sword": {
       "name": "Demon Hunter Sword",
@@ -347,7 +581,12 @@
         "https://mlbbhub.com/images/items/demon-hunter-sword.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Demon Hunter Sword",
+      "aliases": [
+        "Demon Hunter Sword"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "dire-hit": {
       "name": "Dire Hit",
@@ -359,14 +598,19 @@
         "https://mlbbhub.com/images/items/dire-hit.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Dire Hit",
+      "aliases": [
+        "Dire Hit"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "divine-glaive": {
       "name": "Divine Glaive",
       "gold": 1970,
       "stats": {
         "cooldownReductionPct": 0,
-        "magicPower": 60,
+        "magicPower": 65,
         "magicPenetrationPct": 40
       },
       "effect": "Spellbreaker",
@@ -381,17 +625,30 @@
         "https://mlbbhub.com/images/items/divine-glaive.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Divine%20Glaive%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/divine-glaive",
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/divine-glaive",
       "parameters": {
         "penetrationPctPerEnemyMagicDefense": 0.1,
         "bonusPenetrationCapPct": 20
-      }
+      },
+      "effectSummary": "Magic penetration tinggi; tambahan penetrasi mengikuti magic defense lawan.",
+      "effectParameters": {
+        "maxExtraMagicPenetrationPct": 20
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Divine Glaive",
+      "aliases": [
+        "Divine Glaive"
+      ]
     },
     "dominance-ice": {
       "name": "Dominance Ice",
       "gold": 2010,
-      "stats": null,
+      "stats": {
+        "physicalDefense": 40,
+        "magicDefense": 40,
+        "movementSpeedPct": 5
+      },
       "effect": {
         "antiheal": {
           "remainingHealShieldPct": 60,
@@ -403,8 +660,22 @@
       "imageUrls": [
         "https://mlbbhub.com/images/items/dominance-ice.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/dominance-ice",
+      "effectSummary": "Menambah hybrid defense menurut jumlah hero musuh di sekitar; pemulihan dan shield lawan dalam jangkauan menjadi 60%.",
+      "effectParameters": {
+        "antiheal": {
+          "remainingHealShieldPct": 60,
+          "durationSec": 1
+        },
+        "hybridDefensePerEnemy": 8,
+        "maxExtraHybridDefense": 40
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Dominance Ice",
+      "aliases": [
+        "Dominance Ice"
+      ]
     },
     "dreadnaught-armor": {
       "name": "Dreadnaught Armor",
@@ -416,26 +687,45 @@
         "https://mlbbhub.com/images/items/dreadnaught-armor.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Dreadnaught Armor",
+      "aliases": [
+        "Dreadnaught Armor"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "elegant-gem": {
       "name": "Elegant Gem",
       "gold": 700,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "hp": 300,
+        "mana": 380
+      },
+      "effect": "Saat HP atau mana rendah, memicu pemulihan 15%.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/elegant-gem.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/elegant-gem",
+      "effectSummary": "Saat HP atau mana rendah, memicu pemulihan 15%.",
+      "effectParameters": {
+        "thresholdPct": 50,
+        "restorePct": 15,
+        "cooldownSec": 60
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Elegant Gem",
+      "aliases": [
+        "Elegant Gem"
+      ]
     },
     "enchanted-talisman": {
       "name": "Enchanted Talisman",
       "gold": 2070,
       "stats": {
         "cooldownReductionPct": 15,
-        "magicPower": 75,
+        "magicPower": 70,
         "hp": 300
       },
       "effect": "Mana Spring / Magic Mastery",
@@ -452,13 +742,24 @@
         "https://mlbbhub.com/images/items/enchanted-talisman.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Enchanted%20Talisman%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/enchanted-talisman",
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/enchanted-talisman",
       "parameters": {
         "manaRestorePct": 15,
         "manaRestoreIntervalSec": 10,
         "cdrCapBonusPct": 5
-      }
+      },
+      "effectSummary": "Pulihkan 15% mana maksimum setiap 10 detik; batas CDR bertambah 5 poin persentase.",
+      "effectParameters": {
+        "manaRestorePct": 15,
+        "intervalSec": 10,
+        "cdrCapBonusPct": 5
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Enchanted Talisman",
+      "aliases": [
+        "Enchanted Talisman"
+      ]
     },
     "encourage": {
       "name": "Encourage",
@@ -470,23 +771,45 @@
         "https://mlbbhub.com/images/items/encourage.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Encourage",
+      "aliases": [
+        "Encourage"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "endless-battle": {
       "name": "Endless Battle",
       "gold": 2330,
       "stats": {
-        "cooldownReductionPct": 10
+        "cooldownReductionPct": 10,
+        "physicalAttack": 60,
+        "hp": 250,
+        "movementSpeedPct": 5,
+        "manaRegen": 5
       },
-      "effect": null,
+      "effect": "Sesudah skill, basic attack berikutnya dalam 3 detik menghasilkan true damage tambahan dan memulihkan HP.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/endless-battle.webp",
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/endless_battle.png",
         "https://mlbbhub.com/images/items/endless-battle.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/endless-battle",
+      "effectSummary": "Sesudah skill, basic attack berikutnya dalam 3 detik menghasilkan true damage tambahan dan memulihkan HP.",
+      "effectParameters": {
+        "trueDamageTotalPhysicalAttackPct": 60,
+        "healBase": 80,
+        "healPhysicalAttackPct": 40,
+        "triggerWindowSec": 3,
+        "cooldownSec": 1.5
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Endless Battle",
+      "aliases": [
+        "Endless Battle"
+      ]
     },
     "exotic-veil": {
       "name": "Exotic Veil",
@@ -498,7 +821,12 @@
         "https://mlbbhub.com/images/items/exotic-veil.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Exotic Veil",
+      "aliases": [
+        "Exotic Veil"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "expert-gloves": {
       "name": "Expert Gloves",
@@ -510,7 +838,12 @@
         "https://mlbbhub.com/images/items/expert-gloves.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Expert Gloves",
+      "aliases": [
+        "Expert Gloves"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "favor": {
       "name": "Favor",
@@ -522,7 +855,12 @@
         "https://mlbbhub.com/images/items/favor.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Favor",
+      "aliases": [
+        "Favor"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "feather-of-heaven": {
       "name": "Feather of Heaven",
@@ -536,7 +874,12 @@
         "https://mlbbhub.com/images/items/feather-of-heaven.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Feather of Heaven",
+      "aliases": [
+        "Feather of Heaven"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "flame-retribution": {
       "name": "Flame Retribution",
@@ -548,7 +891,12 @@
         "https://mlbbhub.com/images/items/flame-retribution.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Flame Retribution",
+      "aliases": [
+        "Flame Retribution"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "flask-of-the-oasis": {
       "name": "Flask of the Oasis",
@@ -562,14 +910,20 @@
         "https://mlbbhub.com/images/items/flask-of-the-oasis.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Flask of the Oasis",
+      "aliases": [
+        "Flask of the Oasis"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "fleeting-time": {
       "name": "Fleeting Time",
       "gold": 2050,
       "stats": {
         "cooldownReductionPct": 15,
-        "hp": 600
+        "hp": 600,
+        "adaptiveAttack": 30
       },
       "effect": "Timestream",
       "recipe": null,
@@ -578,8 +932,17 @@
         "https://mlbbhub.com/images/items/fleeting-time.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Fleeting%20Time%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/fleeting-time"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/fleeting-time",
+      "effectSummary": "Kill atau assist mengurangi sisa cooldown ultimate 30%.",
+      "effectParameters": {
+        "currentUltimateCooldownReductionPct": 30
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Fleeting Time",
+      "aliases": [
+        "Fleeting Time"
+      ]
     },
     "flower-of-hope": {
       "name": "Flower of Hope",
@@ -591,7 +954,12 @@
         "https://mlbbhub.com/images/items/flower-of-hope.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Flower of Hope",
+      "aliases": [
+        "Flower of Hope"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "fury-hammer": {
       "name": "Fury Hammer",
@@ -603,7 +971,12 @@
         "https://mlbbhub.com/images/items/fury-hammer.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Fury Hammer",
+      "aliases": [
+        "Fury Hammer"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "genius-wand": {
       "name": "Genius Wand",
@@ -611,7 +984,8 @@
       "stats": {
         "cooldownReductionPct": 0,
         "magicPower": 75,
-        "movementSpeedPct": 5
+        "movementSpeedPct": 5,
+        "magicPenetration": 10
       },
       "effect": "Magic",
       "recipe": null,
@@ -620,8 +994,18 @@
         "https://mlbbhub.com/images/items/genius-wand.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Genius%20Wand%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/genius-wand"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/genius-wand",
+      "effectSummary": "Magic damage mengurangi magic defense target; dapat menumpuk tiga kali.",
+      "effectParameters": {
+        "maxStacks": 3,
+        "durationSec": 2
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Genius Wand",
+      "aliases": [
+        "Genius Wand"
+      ]
     },
     "glowing-wand": {
       "name": "Glowing Wand",
@@ -639,12 +1023,26 @@
         "https://mlbbhub.com/images/items/glowing-wand.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Glowing%20Wand%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/glowing-wand",
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/glowing-wand",
       "parameters": {
         "enemyShieldAndRegenMultiplier": 0.6,
         "durationSec": 3
-      }
+      },
+      "effectSummary": "Magic damage membakar target selama tiga detik dan menekan heal/shield menjadi 60%.",
+      "effectParameters": {
+        "burnTargetMaxHpPerSecPct": 1,
+        "burnDurationSec": 3,
+        "antiheal": {
+          "remainingHealShieldPct": 60,
+          "durationSec": 3
+        }
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Glowing Wand",
+      "aliases": [
+        "Glowing Wand"
+      ]
     },
     "golden-staff": {
       "name": "Golden Staff",
@@ -656,41 +1054,77 @@
         "https://mlbbhub.com/images/items/golden-staff.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Golden Staff",
+      "aliases": [
+        "Golden Staff"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "great-dragon-spear": {
       "name": "Great Dragon Spear",
       "gold": 2140,
       "stats": {
-        "cooldownReductionPct": 10
+        "cooldownReductionPct": 10,
+        "physicalAttack": 70,
+        "critChancePct": 20
       },
-      "effect": null,
+      "effect": "Penggunaan ultimate memberikan bonus movement speed sementara.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/great-dragon-spear.webp",
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/great_dragon_spear.png",
         "https://mlbbhub.com/images/items/great-dragon-spear.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/great-dragon-spear",
+      "effectSummary": "Penggunaan ultimate memberikan bonus movement speed sementara.",
+      "effectParameters": {
+        "movementSpeedBonusPct": 30,
+        "durationSec": 7.5,
+        "cooldownSec": 15
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Great Dragon Spear",
+      "aliases": [
+        "Great Dragon Spear"
+      ]
     },
     "guardian-helmet": {
       "name": "Guardian Helmet",
       "gold": 2500,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "hp": 1800,
+        "hpRegen": 20
+      },
+      "effect": "Setelah lima detik di luar combat, regenerasi HP meningkat.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/guardian-helmet.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/guardian-helmet",
+      "effectSummary": "Setelah lima detik di luar combat, regenerasi HP meningkat.",
+      "effectParameters": {
+        "outOfCombatSec": 5,
+        "healMaxHpPerSecPct": 2.5
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Guardian Helmet",
+      "aliases": [
+        "Guardian Helmet"
+      ]
     },
     "haass-claws": {
       "name": "Haas's Claws",
       "gold": 2020,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "physicalAttack": 40,
+        "attackSpeedPct": 15,
+        "critChancePct": 20,
+        "lifestealPct": 20
+      },
+      "effect": "Basic attack kritikal memberi tambahan attack speed selama dua detik.",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/haas_claws.png",
@@ -698,8 +1132,19 @@
         "https://mlbbhub.com/images/items/haass-claws.png",
         "https://mlbbhub.com/images/items/haass-claws.webp"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/haas-claws",
+      "effectSummary": "Basic attack kritikal memberi tambahan attack speed selama dua detik.",
+      "effectParameters": {
+        "attackSpeedBonusPct": 20,
+        "durationSec": 2
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Haas' Claws",
+      "aliases": [
+        "Haas's Claws",
+        "Haas' Claws"
+      ]
     },
     "healing-necklace": {
       "name": "Healing Necklace",
@@ -711,7 +1156,12 @@
         "https://mlbbhub.com/images/items/healing-necklace.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Healing Necklace",
+      "aliases": [
+        "Healing Necklace"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "heros-ring": {
       "name": "Hero's Ring",
@@ -725,7 +1175,12 @@
         "https://mlbbhub.com/images/items/heros-ring.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Hero's Ring",
+      "aliases": [
+        "Hero's Ring"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "holy-crystal": {
       "name": "Holy Crystal",
@@ -741,24 +1196,50 @@
         "https://mlbbhub.com/images/items/holy-crystal.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Holy%20Crystal%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/holy-crystal"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/holy-crystal",
+      "effectSummary": "Meningkatkan magic power berdasarkan level hero.",
+      "effectParameters": {
+        "magicPowerBonusPctRange": [
+          21,
+          35
+        ]
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Holy Crystal",
+      "aliases": [
+        "Holy Crystal"
+      ]
     },
     "hunter-strike": {
       "name": "Hunter Strike",
       "gold": 2010,
       "stats": {
-        "cooldownReductionPct": 10
+        "cooldownReductionPct": 10,
+        "physicalAttack": 80,
+        "physicalPenetration": 15
       },
-      "effect": null,
+      "effect": "Lima hit pada hero atau creep yang sama memicu bonus movement speed yang berkurang seiring waktu.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/hunter-strike.webp",
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/hunter_strike.png",
         "https://mlbbhub.com/images/items/hunter-strike.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/hunter-strike",
+      "effectSummary": "Lima hit pada hero atau creep yang sama memicu bonus movement speed yang berkurang seiring waktu.",
+      "effectParameters": {
+        "hits": 5,
+        "movementSpeedBonusPct": 50,
+        "durationSec": 3,
+        "cooldownSec": 8
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Hunter Strike",
+      "aliases": [
+        "Hunter Strike"
+      ]
     },
     "ice-queen-wand": {
       "name": "Ice Queen Wand",
@@ -767,7 +1248,8 @@
         "cooldownReductionPct": 0,
         "hp": 300,
         "magicPower": 60,
-        "spellVampPct": 10
+        "spellVampPct": 10,
+        "movementSpeedPct": 7
       },
       "effect": "Ice Bound",
       "recipe": null,
@@ -776,8 +1258,20 @@
         "https://mlbbhub.com/images/items/ice-queen-wand.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Ice%20Queen%20Wand%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/ice-queen-wand"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/ice-queen-wand",
+      "effectSummary": "Skill memberi slow yang dapat menumpuk hingga tiga kali.",
+      "effectParameters": {
+        "slowPerStackPct": 10,
+        "durationSec": 2,
+        "maxStacks": 3,
+        "triggerIntervalSec": 0.4
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Ice Queen Wand",
+      "aliases": [
+        "Ice Queen Wand"
+      ]
     },
     "ice-retribution": {
       "name": "Ice Retribution",
@@ -789,21 +1283,41 @@
         "https://mlbbhub.com/images/items/ice-retribution.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Ice Retribution",
+      "aliases": [
+        "Ice Retribution"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "immortality": {
       "name": "Immortality",
       "gold": 2120,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "hp": 850,
+        "physicalDefense": 15
+      },
+      "effect": "Bangkit setelah 2,5 detik dengan 16% HP dan shield sementara.",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/immortality.png",
         "https://mlbbhub.com/images/items/immortality.png",
         "https://mlbbhub.com/images/items/immortality.webp"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/immortality",
+      "effectSummary": "Bangkit setelah 2,5 detik dengan 16% HP dan shield sementara.",
+      "effectParameters": {
+        "reviveDelaySec": 2.5,
+        "reviveHpPct": 16,
+        "shieldDurationSec": 3,
+        "cooldownSec": 210
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Immortality",
+      "aliases": [
+        "Immortality"
+      ]
     },
     "iron-hunting-bow": {
       "name": "Iron Hunting Bow",
@@ -817,7 +1331,12 @@
         "https://mlbbhub.com/images/items/iron-hunting-bow.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Iron Hunting Bow",
+      "aliases": [
+        "Iron Hunting Bow"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "javelin": {
       "name": "Javelin",
@@ -829,7 +1348,12 @@
         "https://mlbbhub.com/images/items/javelin.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Javelin",
+      "aliases": [
+        "Javelin"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "knife": {
       "name": "Knife",
@@ -841,7 +1365,12 @@
         "https://mlbbhub.com/images/items/knife.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Knife",
+      "aliases": [
+        "Knife"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "lantern-of-hope": {
       "name": "Lantern of Hope",
@@ -853,7 +1382,12 @@
         "https://mlbbhub.com/images/items/lantern-of-hope.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Lantern of Hope",
+      "aliases": [
+        "Lantern of Hope"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "leather-jerkin": {
       "name": "Leather Jerkin",
@@ -865,7 +1399,12 @@
         "https://mlbbhub.com/images/items/leather-jerkin.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Leather Jerkin",
+      "aliases": [
+        "Leather Jerkin"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "legion-sword": {
       "name": "Legion Sword",
@@ -877,7 +1416,12 @@
         "https://mlbbhub.com/images/items/legion-sword.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Legion Sword",
+      "aliases": [
+        "Legion Sword"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "lightning-truncheon": {
       "name": "Lightning Truncheon",
@@ -894,8 +1438,19 @@
         "https://mlbbhub.com/images/items/lightning-truncheon.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Lightning%20Truncheon%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/lightning-truncheon"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/lightning-truncheon",
+      "effectSummary": "Magic skill memicu pantulan magic damage berkala.",
+      "effectParameters": {
+        "damageBase": 255,
+        "magicPowerScalingPct": 85,
+        "cooldownSec": 6
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Lightning Truncheon",
+      "aliases": [
+        "Lightning Truncheon"
+      ]
     },
     "magic-blade": {
       "name": "Magic Blade",
@@ -907,7 +1462,12 @@
         "https://mlbbhub.com/images/items/magic-blade.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Magic Blade",
+      "aliases": [
+        "Magic Blade"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "magic-boots": {
       "name": "Magic Boots",
@@ -927,7 +1487,12 @@
         "https://mlbbhub.com/images/items/magic-boots.webp"
       ],
       "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/magic-boots"
+      "source": "https://mlbbhub.com/items/magic-boots",
+      "displayName": "Magic Boots",
+      "aliases": [
+        "Magic Boots"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "magic-necklace": {
       "name": "Magic Necklace",
@@ -939,7 +1504,12 @@
         "https://mlbbhub.com/images/items/magic-necklace.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Magic Necklace",
+      "aliases": [
+        "Magic Necklace"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "magic-potion": {
       "name": "Magic Potion",
@@ -951,7 +1521,12 @@
         "https://mlbbhub.com/images/items/magic-potion.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Magic Potion",
+      "aliases": [
+        "Magic Potion"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "magic-resist-cloak": {
       "name": "Magic Resist Cloak",
@@ -963,7 +1538,12 @@
         "https://mlbbhub.com/images/items/magic-resist-cloak.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Magic Resist Cloak",
+      "aliases": [
+        "Magic Resist Cloak"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "magic-wand": {
       "name": "Magic Wand",
@@ -975,35 +1555,67 @@
         "https://mlbbhub.com/images/items/magic-wand.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Magic Wand",
+      "aliases": [
+        "Magic Wand"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "malefic-gun": {
       "name": "Malefic Gun",
       "gold": 2120,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "physicalAttack": 40,
+        "attackSpeedPct": 20
+      },
+      "effect": "Penetrasi fisik 30%, jangkauan basic attack bertambah 12%; serangan memberi movement speed sementara.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/malefic-gun.webp",
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/malefic_gun.png",
         "https://mlbbhub.com/images/items/malefic-gun.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/malefic-gun",
+      "effectSummary": "Penetrasi fisik 30%, jangkauan basic attack bertambah 12%; serangan memberi movement speed sementara.",
+      "effectParameters": {
+        "physicalPenetrationPct": 30,
+        "basicAttackRangeBonusPct": 12,
+        "movementSpeedBonusPct": 10,
+        "movementSpeedDurationSec": 0.5
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Malefic Gun",
+      "aliases": [
+        "Malefic Gun"
+      ]
     },
     "malefic-roar": {
       "name": "Malefic Roar",
       "gold": 2060,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "physicalAttack": 60
+      },
+      "effect": "Memberikan physical penetration; penetrasi ekstra meningkat berdasarkan physical defense lawan.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/malefic-roar.webp",
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/malefic_roar.png",
         "https://mlbbhub.com/images/items/malefic-roar.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/malefic-roar",
+      "effectSummary": "Memberikan physical penetration; penetrasi ekstra meningkat berdasarkan physical defense lawan.",
+      "effectParameters": {
+        "basePhysicalPenetrationPct": 30,
+        "maxExtraPhysicalPenetrationPct": 30
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Malefic Roar",
+      "aliases": [
+        "Malefic Roar"
+      ]
     },
     "molten-essence": {
       "name": "Molten Essence",
@@ -1015,7 +1627,12 @@
         "https://mlbbhub.com/images/items/molten-essence.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Molten Essence",
+      "aliases": [
+        "Molten Essence"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "mystery-codex": {
       "name": "Mystery Codex",
@@ -1027,7 +1644,12 @@
         "https://mlbbhub.com/images/items/mystery-codex.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Mystery Codex",
+      "aliases": [
+        "Mystery Codex"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "mystic-container": {
       "name": "Mystic Container",
@@ -1039,7 +1661,12 @@
         "https://mlbbhub.com/images/items/mystic-container.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Mystic Container",
+      "aliases": [
+        "Mystic Container"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "ogre-tomahawk": {
       "name": "Ogre Tomahawk",
@@ -1051,19 +1678,38 @@
         "https://mlbbhub.com/images/items/ogre-tomahawk.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Ogre Tomahawk",
+      "aliases": [
+        "Ogre Tomahawk"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "oracle": {
       "name": "Oracle",
       "gold": 1860,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "hp": 850,
+        "physicalDefense": 20,
+        "magicDefense": 20,
+        "cooldownReductionPct": 10
+      },
+      "effect": "Meningkatkan shield dan pemulihan HP yang diterima sebesar 25%.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/oracle.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/oracle",
+      "effectSummary": "Meningkatkan shield dan pemulihan HP yang diterima sebesar 25%.",
+      "effectParameters": {
+        "receivedHealShieldBonusPct": 25
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Oracle",
+      "aliases": [
+        "Oracle"
+      ]
     },
     "power-crystal": {
       "name": "Power Crystal",
@@ -1075,7 +1721,12 @@
         "https://mlbbhub.com/images/items/power-crystal.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Power Crystal",
+      "aliases": [
+        "Power Crystal"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "power-potion": {
       "name": "Power Potion",
@@ -1087,33 +1738,69 @@
         "https://mlbbhub.com/images/items/power-potion.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Power Potion",
+      "aliases": [
+        "Power Potion"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "queens-wings": {
       "name": "Queen's Wings",
       "gold": 2250,
       "stats": {
-        "cooldownReductionPct": 10
+        "cooldownReductionPct": 10,
+        "hp": 750,
+        "adaptiveAttack": 30,
+        "spellVampPct": 10
       },
-      "effect": null,
+      "effect": "HP di bawah 40% memicu pengurangan damage 30% selama 3 detik; juga menambah damage saat HP rendah.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/queens-wings.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/queen-s-wings",
+      "effectSummary": "HP di bawah 40% memicu pengurangan damage 30% selama 3 detik; juga menambah damage saat HP rendah.",
+      "effectParameters": {
+        "hpThresholdPct": 40,
+        "damageReductionPct": 30,
+        "durationSec": 3,
+        "cooldownSec": 60,
+        "skillCooldownReduceSec": 2,
+        "maxDamageBonusPct": 15
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Queen's Wings",
+      "aliases": [
+        "Queen's Wings"
+      ]
     },
     "radiant-armor": {
       "name": "Radiant Armor",
       "gold": 1880,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "hp": 950,
+        "magicDefense": 40,
+        "hpRegen": 12
+      },
+      "effect": "Magic damage masuk menumpuk magic defense sementara, hingga enam stack.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/radiant-armor.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/radiant-armor",
+      "effectSummary": "Magic damage masuk menumpuk magic defense sementara, hingga enam stack.",
+      "effectParameters": {
+        "maxStacks": 6,
+        "durationSec": 5
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Radiant Armor",
+      "aliases": [
+        "Radiant Armor"
+      ]
     },
     "rapid-boots": {
       "name": "Rapid Boots",
@@ -1127,7 +1814,12 @@
         "https://mlbbhub.com/images/items/rapid-boots.webp"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Rapid Boots",
+      "aliases": [
+        "Rapid Boots"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "regular-spear": {
       "name": "Regular Spear",
@@ -1139,7 +1831,12 @@
         "https://mlbbhub.com/images/items/regular-spear.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Regular Spear",
+      "aliases": [
+        "Regular Spear"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "rock-potion": {
       "name": "Rock Potion",
@@ -1151,7 +1848,12 @@
         "https://mlbbhub.com/images/items/rock-potion.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Rock Potion",
+      "aliases": [
+        "Rock Potion"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "rogue-meteor": {
       "name": "Rogue Meteor",
@@ -1163,26 +1865,50 @@
         "https://mlbbhub.com/images/items/rogue-meteor.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Rogue Meteor",
+      "aliases": [
+        "Rogue Meteor"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "rose-gold-meteor": {
       "name": "Rose Gold Meteor",
       "gold": 2030,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "physicalAttack": 30,
+        "attackSpeedPct": 20,
+        "lifestealPct": 10
+      },
+      "effect": "Extra physical attack menambah hybrid defense; HP kritis memicu shield dan movement speed.",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/rose_gold_meteor.png",
         "https://mlbbhub.com/images/items/rose-gold-meteor.png",
         "https://mlbbhub.com/images/items/rose-gold-meteor.webp"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/rose-gold-meteor",
+      "effectSummary": "Extra physical attack menambah hybrid defense; HP kritis memicu shield dan movement speed.",
+      "effectParameters": {
+        "maxHybridDefense": 50,
+        "hpThresholdPct": 30,
+        "shieldPerLevel": 120,
+        "cooldownSec": 60
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Rose Gold Meteor",
+      "aliases": [
+        "Rose Gold Meteor"
+      ]
     },
     "sea-halberd": {
       "name": "Sea Halberd",
       "gold": 2050,
-      "stats": null,
+      "stats": {
+        "physicalAttack": 80,
+        "attackSpeedPct": 20
+      },
       "effect": {
         "antiheal": {
           "remainingHealShieldPct": 60,
@@ -1196,8 +1922,21 @@
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/sea_halberd.png",
         "https://mlbbhub.com/images/items/sea-halberd.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/sea-halberd",
+      "effectSummary": "Menekan heal/shield lawan menjadi 60% selama tiga detik; bonus damage terhadap lawan dengan extra HP lebih tinggi.",
+      "effectParameters": {
+        "antiheal": {
+          "remainingHealShieldPct": 60,
+          "durationSec": 3
+        },
+        "damageBonusPct": 8
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Sea Halberd",
+      "aliases": [
+        "Sea Halberd"
+      ]
     },
     "silence-robe": {
       "name": "Silence Robe",
@@ -1209,7 +1948,12 @@
         "https://mlbbhub.com/images/items/silence-robe.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Silence Robe",
+      "aliases": [
+        "Silence Robe"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "sky-piercer": {
       "name": "Sky Piercer",
@@ -1226,7 +1970,12 @@
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Sky%20Piercer%20ML.png"
       ],
       "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/sky-piercer"
+      "source": "https://mlbbhub.com/items/sky-piercer",
+      "displayName": "Sky Piercer",
+      "aliases": [
+        "Sky Piercer"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "starlium-scythe": {
       "name": "Starlium Scythe",
@@ -1240,7 +1989,12 @@
         "https://mlbbhub.com/images/items/starlium-scythe.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Starlium Scythe",
+      "aliases": [
+        "Starlium Scythe"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "steel-legplates": {
       "name": "Steel Legplates",
@@ -1252,7 +2006,12 @@
         "https://mlbbhub.com/images/items/steel-legplates.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Steel Legplates",
+      "aliases": [
+        "Steel Legplates"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "swift-boots": {
       "name": "Swift Boots",
@@ -1266,7 +2025,12 @@
         "https://mlbbhub.com/images/items/swift-boots.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Swift Boots",
+      "aliases": [
+        "Swift Boots"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "swift-crossbow": {
       "name": "Swift Crossbow",
@@ -1278,7 +2042,12 @@
         "https://mlbbhub.com/images/items/swift-crossbow.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Swift Crossbow",
+      "aliases": [
+        "Swift Crossbow"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "throw-forbidden": {
       "name": "Throw Forbidden",
@@ -1290,7 +2059,12 @@
         "https://mlbbhub.com/images/items/throw-forbidden.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Throw Forbidden",
+      "aliases": [
+        "Throw Forbidden"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "thunder-belt": {
       "name": "Thunder Belt",
@@ -1302,7 +2076,12 @@
         "https://mlbbhub.com/images/items/thunder-belt.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Thunder Belt",
+      "aliases": [
+        "Thunder Belt"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "tome-of-evil": {
       "name": "Tome of Evil",
@@ -1316,7 +2095,12 @@
         "https://mlbbhub.com/images/items/tome-of-evil.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Tome of Evil",
+      "aliases": [
+        "Tome of Evil"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "tough-boots": {
       "name": "Tough Boots",
@@ -1334,8 +2118,17 @@
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Tough%20Boots%20ML.png",
         "https://mlbbhub.com/images/items/tough-boots.webp"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/tough-boots"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/tough-boots",
+      "effectSummary": "Resilience mengurangi durasi CC dan slow yang dapat dipengaruhi atribut tersebut.",
+      "effectParameters": {
+        "resiliencePct": 25
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Tough Boots",
+      "aliases": [
+        "Tough Boots"
+      ]
     },
     "vampire-mallet": {
       "name": "Vampire Mallet",
@@ -1347,7 +2140,12 @@
         "https://mlbbhub.com/images/items/vampire-mallet.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Vampire Mallet",
+      "aliases": [
+        "Vampire Mallet"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "vitality-crystal": {
       "name": "Vitality Crystal",
@@ -1359,70 +2157,133 @@
         "https://mlbbhub.com/images/items/vitality-crystal.png"
       ],
       "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "source": "https://mlbbhub.com/items",
+      "displayName": "Vitality Crystal",
+      "aliases": [
+        "Vitality Crystal"
+      ],
+      "reviewStatus": "legacy_partial"
     },
     "war-axe": {
       "name": "War Axe",
       "gold": 2100,
       "stats": {
-        "cooldownReductionPct": 10
+        "cooldownReductionPct": 10,
+        "physicalAttack": 35,
+        "hp": 400,
+        "hybridLifestealPct": 8
       },
-      "effect": null,
+      "effect": "Combat menumpuk physical attack hingga enam stack; saat penuh menambah true damage. Efek lebih rendah untuk role tertentu.",
       "recipe": null,
       "imageUrls": [
         "https://mlbbhub.com/images/items/war-axe.png"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/war-axe",
+      "effectSummary": "Combat menumpuk physical attack hingga enam stack; saat penuh menambah true damage. Efek lebih rendah untuk role tertentu.",
+      "effectParameters": {
+        "physicalAttackPerStack": 12,
+        "maxStacks": 6,
+        "durationSec": 4,
+        "fullStackTrueDamagePct": 10
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "War Axe",
+      "aliases": [
+        "War Axe"
+      ]
     },
     "warrior-boots": {
       "name": "Warrior Boots",
       "gold": 720,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "movementSpeed": 40,
+        "physicalDefense": 18
+      },
+      "effect": "Physical hit masuk menumpuk physical defense sementara.",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/warrior_boots.png",
         "https://mlbbhub.com/images/items/warrior-boots.png",
         "https://mlbbhub.com/images/items/warrior-boots.webp"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/warrior-boots",
+      "effectSummary": "Physical hit masuk menumpuk physical defense sementara.",
+      "effectParameters": {
+        "physicalDefensePerStack": 4,
+        "maxExtraDefense": 20,
+        "durationSec": 3
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Warrior Boots",
+      "aliases": [
+        "Warrior Boots"
+      ]
     },
     "wind-of-nature": {
       "name": "Wind of Nature",
       "gold": 1910,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "physicalAttack": 30,
+        "attackSpeedPct": 20,
+        "lifestealPct": 10
+      },
+      "effect": "Aktif: kebal terhadap physical damage selama dua detik; durasi setengah bagi non-marksman.",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/wind_of_nature.png",
         "https://mlbbhub.com/images/items/wind-of-nature.png",
         "https://mlbbhub.com/images/items/wind-of-nature.webp"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/wind-of-nature",
+      "effectSummary": "Aktif: kebal terhadap physical damage selama dua detik; durasi setengah bagi non-marksman.",
+      "effectParameters": {
+        "physicalImmunitySec": 2,
+        "nonMarksmanDurationSec": 1,
+        "cooldownSec": 90
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Wind of Nature",
+      "aliases": [
+        "Wind of Nature"
+      ]
     },
     "windtalker": {
       "name": "Windtalker",
       "gold": 1880,
-      "stats": null,
-      "effect": null,
+      "stats": {
+        "attackSpeedPct": 35,
+        "critChancePct": 20,
+        "movementSpeed": 20
+      },
+      "effect": "Basic attack secara berkala menghasilkan magic damage ke hingga tiga target; efek dapat kritikal.",
       "recipe": null,
       "imageUrls": [
         "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/windtalker.png",
         "https://mlbbhub.com/images/items/windtalker.png",
         "https://mlbbhub.com/images/items/windtalker.webp"
       ],
-      "status": "partial_catalog",
-      "source": "https://mlbbhub.com/items"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/windtalker",
+      "effectSummary": "Basic attack secara berkala menghasilkan magic damage ke hingga tiga target; efek dapat kritikal.",
+      "effectParameters": {
+        "maxTargets": 3
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Windtalker",
+      "aliases": [
+        "Windtalker"
+      ]
     },
     "winter-crown": {
       "name": "Winter Crown",
       "gold": 1910,
       "stats": {
         "cooldownReductionPct": 5,
-        "hp": 400
+        "hp": 400,
+        "adaptiveAttack": 45
       },
       "effect": "Frozen",
       "recipe": null,
@@ -1431,8 +2292,18 @@
         "https://mlbbhub.com/images/items/winter-crown.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Winter%20Crown%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/winter-crown"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/winter-crown",
+      "effectSummary": "Aktif: kebal damage dan tidak dapat ditarget selama dua detik; pengguna tidak dapat bergerak atau memulai skill.",
+      "effectParameters": {
+        "durationSec": 2,
+        "cooldownSec": 100
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Winter Crown",
+      "aliases": [
+        "Winter Crown"
+      ]
     },
     "wishing-lantern": {
       "name": "Wishing Lantern",
@@ -1449,9 +2320,19 @@
         "https://mlbbhub.com/images/items/wishing-lantern.png",
         "https://liquipedia.net/mobilelegends/Special:Redirect/file/Item%20Wishing%20Lantern%20ML.png"
       ],
-      "status": "partial_stats",
-      "source": "https://mlbbhub.com/items/wishing-lantern"
+      "status": "reference_reviewed_partial",
+      "source": "https://mlbbdex.com/en/items/wishing-lantern",
+      "effectSummary": "Setiap akumulasi 900 magic damage sebelum reduksi memicu damage tambahan berdasarkan HP target saat ini.",
+      "effectParameters": {
+        "magicDamageThreshold": 900,
+        "targetCurrentHpDamagePct": 8
+      },
+      "reviewPatch": "2.2.38",
+      "displayName": "Wishing Lantern",
+      "aliases": [
+        "Wishing Lantern"
+      ]
     }
   },
-  "coreVersion": "1.1"
+  "coreVersion": "1.2-audit"
 }
